@@ -1,0 +1,47 @@
+name: finviz-scan
+
+on:
+  push:
+    paths:
+      - "finviz/**"
+      - ".github/workflows/finviz-scan.yml"
+  schedule:
+    # 15:45 UTC = 17:45 בישראל (שעון חורף), שני-שישי
+    - cron: "45 15 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily או prejump"
+        default: "daily"
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Run scan
+        run: |
+          set +e
+          python finviz/scanner.py > finviz/last_run.log 2>&1
+          echo "exit code: $?" >> finviz/last_run.log
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MODE: ${{ github.event.inputs.mode || 'daily' }}
+      - name: Save log to repo
+        if: always()
+        run: |
+          git config user.name "finviz-scan"
+          git config user.email "finviz-scan@users.noreply.github.com"
+          git add finviz/last_run.log
+          git commit -m "finviz scan log $(date -u +%FT%TZ)" || exit 0
+          git pull --rebase origin main || true
+          git push origin HEAD:main
