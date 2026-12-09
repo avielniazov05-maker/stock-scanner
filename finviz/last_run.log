@@ -1,47 +1,50 @@
-segment cap_mid,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=243 got=243
-segment cap_mid,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=511 got=511
-segment cap_large,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=100 got=100
-segment cap_large,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=657 got=657
+segment cap_mid,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=240 got=240
+segment cap_mid,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=510 got=510
+segment cap_large,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=103 got=103
+segment cap_large,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=656 got=656
 segment cap_mega,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=0 got=0
-segment cap_mega,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=68 got=68
-1579 tickers
+segment cap_mega,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=69 got=69
+1578 tickers
 [no telegram creds]
 סריקת תמיכות (קו כחול של Finviz)
-נסרקו 1579 מתוך 1579
+נסרקו 1578 מתוך 1578
 
-בתעלה/קו עולה (71):
-ABBV, AEO, AES, AMP, ARCC, AXP, BBVA, BEN, BLK, BNY, BRKR, BSY, CF, CNK, CNO, CRBG, CRGY, CRM, CVX, CZR, DAL, DLB, DLO, ELV, EQH, EQNR, FDXF, FITB, FRSH, FTV, GFL, HCA, HLT, INTU, KNX, LNC, MAN, MANH, MAR, MEOH, MS, MTG, OMF, ONON, OTEX, OVV, PAGP, PB, PFG, PNC, PRM, PRU, RJF, RMD, SAP, SNDR, SONY, SPCX, SPNT, SSL, SWKS, TEAM, TEVA, THC, TROW, TSLA, UBS, USB, VG, VOYA, WFC
+בתעלה/קו עולה (76):
+ABBV, AEO, AES, AMP, APPN, ARCC, AXP, BBVA, BEN, BLK, BNY, BRKR, BSY, CF, CNK, CNO, CRBG, CRGY, CRM, CVX, CZR, DAL, DLB, DLO, ELV, EQH, EQNR, FDXF, FITB, FRPT, FRSH, FTV, GFL, HCA, HLT, INTU, JKHY, KFY, LNC, MAN, MANH, MAR, MEOH, MS, MTG, OMF, ONON, OTEX, OVV, PAGP, PB, PFG, PNC, PRM, PRU, RGEN, RJF, RMD, SAP, SCHW, SNDR, SONY, SPCX, SPNT, SSL, STT, TEAM, TEVA, THC, TROW, TSLA, UBS, UCB, USB, VOYA, WFC
 
-אופקית (20):
-ACMR, ADM, ALLY, BAC, BIRK, BUSE, CEG, CLDX, COF, CPT, EC, GBCI, HIW, LINE, LRCX, MUR, PBR, TRNO, TWLO, TXCP
+אופקית (23):
+ACMR, ADM, ALLY, BAC, BIRK, BUSE, CEG, CLBK, CLDX, COF, CPT, EC, GBCI, HIW, LINE, LRCX, MUR, NESR, PBR, TRNO, TWLO, TXCP, ZION
 
-קו יורד (לבדוק בעין) (36):
-ARM, BFAM, BNS, CDP, CFG, COIN, EDU, ELPC, FAF, FBP, FFBC, FHN, FIS, GBDC, GDS, HBAN, HOMB, INGR, JPM, KEY, LMND, MNDY, NNN, PNFP, RNST, ROAD, SF, SFBS, SLM, SPXC, STWD, TD, TFSL, TOWN, UBER, VIST
+גבול תחתון של תעלה (1):
+KNX
+
+קו יורד (לבדוק בעין) (40):
+ARM, BFAM, BNS, C, CDP, CFG, CNM, COIN, EDU, ELPC, FBP, FFBC, FHN, FIS, GBDC, GDS, HBAN, HOMB, HSBC, INGR, JPM, KEY, LMND, MNDY, NNN, PNFP, RNST, ROAD, SF, SLM, SMCI, SPXC, STWD, SYF, TD, TFSL, TOWN, UBER, VIST, WLK
 
 גרפים:
-https://finviz.com/screener.ashx?v=210&t=ABBV,ACMR,ADM,AEO,AES,ALLY,AMP,ARCC,ARM,AXP,BAC,BBVA,BEN,BFAM,BIRK,BLK,BNS,BNY,BRKR,BSY
-https://finviz.com/screener.ashx?v=210&t=BUSE,CDP,CEG,CF,CFG,CLDX,CNK,CNO,COF,COIN,CPT,CRBG,CRGY,CRM,CVX,CZR,DAL,DLB,DLO,EC
-https://finviz.com/screener.ashx?v=210&t=EDU,ELPC,ELV,EQH,EQNR,FAF,FBP,FDXF,FFBC,FHN,FIS,FITB,FRSH,FTV,GBCI,GBDC,GDS,GFL,HBAN,HCA
-https://finviz.com/screener.ashx?v=210&t=HIW,HLT,HOMB,INGR,INTU,JPM,KEY,KNX,LINE,LMND,LNC,LRCX,MAN,MANH,MAR,MEOH,MNDY,MS,MTG,MUR
-https://finviz.com/screener.ashx?v=210&t=NNN,OMF,ONON,OTEX,OVV,PAGP,PB,PBR,PFG,PNC,PNFP,PRM,PRU,RJF,RMD,RNST,ROAD,SAP,SF,SFBS
-https://finviz.com/screener.ashx?v=210&t=SLM,SNDR,SONY,SPCX,SPNT,SPXC,SSL,STWD,SWKS,TD,TEAM,TEVA,TFSL,THC,TOWN,TRNO,TROW,TSLA,TWLO,TXCP
-https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
+https://finviz.com/screener.ashx?v=210&t=ABBV,ACMR,ADM,AEO,AES,ALLY,AMP,APPN,ARCC,ARM,AXP,BAC,BBVA,BEN,BFAM,BIRK,BLK,BNS,BNY,BRKR
+https://finviz.com/screener.ashx?v=210&t=BSY,BUSE,C,CDP,CEG,CF,CFG,CLBK,CLDX,CNK,CNM,CNO,COF,COIN,CPT,CRBG,CRGY,CRM,CVX,CZR
+https://finviz.com/screener.ashx?v=210&t=DAL,DLB,DLO,EC,EDU,ELPC,ELV,EQH,EQNR,FBP,FDXF,FFBC,FHN,FIS,FITB,FRPT,FRSH,FTV,GBCI,GBDC
+https://finviz.com/screener.ashx?v=210&t=GDS,GFL,HBAN,HCA,HIW,HLT,HOMB,HSBC,INGR,INTU,JKHY,JPM,KEY,KFY,KNX,LINE,LMND,LNC,LRCX,MAN
+https://finviz.com/screener.ashx?v=210&t=MANH,MAR,MEOH,MNDY,MS,MTG,MUR,NESR,NNN,OMF,ONON,OTEX,OVV,PAGP,PB,PBR,PFG,PNC,PNFP,PRM
+https://finviz.com/screener.ashx?v=210&t=PRU,RGEN,RJF,RMD,RNST,ROAD,SAP,SCHW,SF,SLM,SMCI,SNDR,SONY,SPCX,SPNT,SPXC,SSL,STT,STWD,SYF
+https://finviz.com/screener.ashx?v=210&t=TD,TEAM,TEVA,TFSL,THC,TOWN,TRNO,TROW,TSLA,TWLO,TXCP,UBER,UBS,UCB,USB,VIST,VOYA,WFC,WLK,ZION
 
 אלה מועמדות לפי הקו. הבדיקה בעין עדיין שלך.
 {
  "ABBV": [
   {
    "group": "ascending",
-   "line": 286.75,
-   "low": 287.12,
-   "close": 289.99,
+   "line": 287.09,
+   "low": 287.11,
+   "close": 290.91,
    "days": 154
   },
   {
    "group": "channel_lower",
-   "line": 286.75,
-   "low": 287.12,
-   "close": 289.99,
+   "line": 287.09,
+   "low": 287.11,
+   "close": 290.91,
    "days": 154
   }
  ],
@@ -50,7 +53,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 40.0,
    "low": 38.91,
-   "close": 39.549,
+   "close": 39.465,
    "days": 175
   }
  ],
@@ -59,14 +62,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 65.0,
    "low": 63.7,
-   "close": 64.064,
+   "close": 64.34,
    "days": 192
   },
   {
    "group": "descending",
-   "line": 64.29,
+   "line": 64.39,
    "low": 63.7,
-   "close": 64.064,
+   "close": 64.34,
    "days": 138
   }
  ],
@@ -75,14 +78,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 19.76,
    "low": 19.42,
-   "close": 19.755,
+   "close": 20.01,
    "days": 61
   },
   {
    "group": "channel_lower",
    "line": 19.76,
    "low": 19.42,
-   "close": 19.755,
+   "close": 20.01,
    "days": 61
   }
  ],
@@ -99,8 +102,8 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "horizontal",
    "line": 36.01,
-   "low": 36.36,
-   "close": 36.535,
+   "low": 36.35,
+   "close": 36.82,
    "days": 185
   }
  ],
@@ -109,55 +112,71 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 487.38,
    "low": 487.09,
-   "close": 493.175,
+   "close": 494.81,
    "days": 170
   },
   {
    "group": "channel_lower",
    "line": 487.38,
    "low": 487.09,
-   "close": 493.175,
+   "close": 494.81,
    "days": 170
+  }
+ ],
+ "APPN": [
+  {
+   "group": "ascending",
+   "line": 54.11,
+   "low": 53.94,
+   "close": 56.95,
+   "days": 96
+  },
+  {
+   "group": "channel_lower",
+   "line": 54.11,
+   "low": 53.94,
+   "close": 56.95,
+   "days": 96
   }
  ],
  "ARCC": [
   {
    "group": "ascending",
-   "line": 18.56,
-   "low": 18.53,
-   "close": 18.535,
+   "line": 18.55,
+   "low": 18.49,
+   "close": 18.53,
    "days": 176
   },
   {
    "group": "channel_lower",
-   "line": 18.56,
-   "low": 18.53,
-   "close": 18.535,
+   "line": 18.55,
+   "low": 18.49,
+   "close": 18.53,
    "days": 176
   }
  ],
  "ARM": [
   {
    "group": "descending",
-   "line": 151.47,
+   "line": 150.96,
    "low": 148.7,
-   "close": 152.14,
+   "close": 153.43,
    "days": 92
   }
  ],
  "AXP": [
   {
    "group": "ascending",
-   "line": 303.8,
+   "line": 303.74,
    "low": 302.405,
-   "close": 304.68,
+   "close": 309.88,
    "days": 176
   },
   {
    "group": "channel_lower",
-   "line": 303.8,
+   "line": 303.74,
    "low": 302.405,
-   "close": 304.68,
+   "close": 309.88,
    "days": 176
   }
  ],
@@ -166,21 +185,21 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 47.01,
    "low": 45.96,
-   "close": 46.145,
+   "close": 46.54,
    "days": 182
   },
   {
    "group": "descending",
-   "line": 45.88,
+   "line": 45.92,
    "low": 45.96,
-   "close": 46.145,
+   "close": 46.54,
    "days": 107
   },
   {
    "group": "channel_lower",
-   "line": 45.88,
+   "line": 45.92,
    "low": 45.96,
-   "close": 46.145,
+   "close": 46.54,
    "days": 107
   }
  ],
@@ -189,14 +208,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 23.71,
    "low": 23.68,
-   "close": 23.84,
+   "close": 23.98,
    "days": 182
   },
   {
    "group": "channel_lower",
    "line": 23.71,
    "low": 23.68,
-   "close": 23.84,
+   "close": 23.98,
    "days": 182
   }
  ],
@@ -204,15 +223,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 33.09,
-   "low": 33.09,
-   "close": 33.59,
+   "low": 33.08,
+   "close": 33.54,
    "days": 176
   },
   {
    "group": "channel_lower",
    "line": 33.09,
-   "low": 33.09,
-   "close": 33.59,
+   "low": 33.08,
+   "close": 33.54,
    "days": 176
   }
  ],
@@ -221,7 +240,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 48.98,
    "low": 48.185,
-   "close": 48.47,
+   "close": 48.67,
    "days": 126
   }
  ],
@@ -230,14 +249,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 31.0,
    "low": 31.22,
-   "close": 31.52,
+   "close": 32.14,
    "days": 142
   },
   {
    "group": "channel_lower",
    "line": 31.0,
    "low": 31.22,
-   "close": 31.52,
+   "close": 32.14,
    "days": 142
   }
  ],
@@ -245,15 +264,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 1117.84,
-   "low": 1112.72,
-   "close": 1124.95,
+   "low": 1112.375,
+   "close": 1135.08,
    "days": 112
   },
   {
    "group": "channel_lower",
    "line": 1117.84,
-   "low": 1112.72,
-   "close": 1124.95,
+   "low": 1112.375,
+   "close": 1135.08,
    "days": 112
   }
  ],
@@ -261,8 +280,8 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 81.94,
-   "low": 82.68,
-   "close": 83.295,
+   "low": 82.65,
+   "close": 83.59,
    "days": 68
   }
  ],
@@ -270,40 +289,40 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 143.84,
-   "low": 143.3,
-   "close": 145.85,
+   "low": 143.23,
+   "close": 147.08,
    "days": 190
   },
   {
    "group": "channel_lower",
    "line": 143.84,
-   "low": 143.3,
-   "close": 145.85,
+   "low": 143.23,
+   "close": 147.08,
    "days": 190
   }
  ],
  "BRKR": [
   {
    "group": "ascending",
-   "line": 58.3,
-   "low": 58.17,
-   "close": 58.826,
+   "line": 57.51,
+   "low": 57.67,
+   "close": 57.95,
    "days": 87
   },
   {
    "group": "channel_lower",
-   "line": 58.3,
-   "low": 58.17,
-   "close": 58.826,
+   "line": 57.51,
+   "low": 57.67,
+   "close": 57.95,
    "days": 87
   }
  ],
  "BSY": [
   {
    "group": "ascending",
-   "line": 42.63,
+   "line": 42.67,
    "low": 42.24,
-   "close": 42.71,
+   "close": 42.49,
    "days": 115
   }
  ],
@@ -312,23 +331,32 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 26.0,
    "low": 26.07,
-   "close": 26.325,
+   "close": 26.5,
    "days": 153
+  }
+ ],
+ "C": [
+  {
+   "group": "descending",
+   "line": 110.63,
+   "low": 110.873,
+   "close": 113.36,
+   "days": 140
   }
  ],
  "CDP": [
   {
    "group": "descending",
-   "line": 30.92,
+   "line": 31.07,
    "low": 30.29,
-   "close": 30.8,
+   "close": 31.2,
    "days": 106
   },
   {
    "group": "channel_lower",
-   "line": 30.92,
+   "line": 31.07,
    "low": 30.29,
-   "close": 30.8,
+   "close": 31.2,
    "days": 106
   }
  ],
@@ -337,21 +365,21 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 240.0,
    "low": 236.81,
-   "close": 239.345,
+   "close": 240.12,
    "days": 111
   },
   {
    "group": "channel_lower",
    "line": 240.0,
    "low": 236.81,
-   "close": 239.345,
+   "close": 240.12,
    "days": 111
   },
   {
    "group": "channel_lower",
    "line": 240.0,
    "low": 236.81,
-   "close": 239.345,
+   "close": 240.12,
    "days": 111
   }
  ],
@@ -360,21 +388,21 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 115.01,
    "low": 115.45,
-   "close": 116.714,
+   "close": 116.58,
    "days": 116
   },
   {
    "group": "channel_lower",
    "line": 115.01,
    "low": 115.45,
-   "close": 116.714,
+   "close": 116.58,
    "days": 116
   },
   {
    "group": "channel_lower",
    "line": 115.01,
    "low": 115.45,
-   "close": 116.714,
+   "close": 116.58,
    "days": 116
   }
  ],
@@ -383,22 +411,38 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 58.71,
    "low": 57.525,
-   "close": 57.985,
+   "close": 58.53,
    "days": 144
   },
   {
    "group": "descending",
    "line": 57.66,
    "low": 57.525,
-   "close": 57.985,
+   "close": 58.53,
    "days": 94
   },
   {
    "group": "channel_lower",
    "line": 57.66,
    "low": 57.525,
-   "close": 57.985,
+   "close": 58.53,
    "days": 94
+  }
+ ],
+ "CLBK": [
+  {
+   "group": "horizontal",
+   "line": 10.75,
+   "low": 10.46,
+   "close": 10.54,
+   "days": 88
+  },
+  {
+   "group": "channel_lower",
+   "line": 10.75,
+   "low": 10.46,
+   "close": 10.54,
+   "days": 88
   }
  ],
  "CLDX": [
@@ -406,14 +450,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 27.5,
    "low": 27.705,
-   "close": 27.901,
+   "close": 27.94,
    "days": 194
   },
   {
    "group": "channel_lower",
    "line": 27.5,
    "low": 27.705,
-   "close": 27.901,
+   "close": 27.94,
    "days": 194
   }
  ],
@@ -422,15 +466,31 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 37.24,
    "low": 37.5,
-   "close": 38.295,
+   "close": 38.65,
    "days": 141
   },
   {
    "group": "channel_lower",
    "line": 37.24,
    "low": 37.5,
-   "close": 38.295,
+   "close": 38.65,
    "days": 141
+  }
+ ],
+ "CNM": [
+  {
+   "group": "descending",
+   "line": 38.25,
+   "low": 37.815,
+   "close": 40.01,
+   "days": 182
+  },
+  {
+   "group": "channel_lower",
+   "line": 38.25,
+   "low": 37.815,
+   "close": 40.01,
+   "days": 182
   }
  ],
  "CNO": [
@@ -438,14 +498,21 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 54.72,
    "low": 55.02,
-   "close": 55.395,
+   "close": 55.56,
    "days": 112
   },
   {
    "group": "channel_lower",
    "line": 54.72,
    "low": 55.02,
-   "close": 55.395,
+   "close": 55.56,
+   "days": 112
+  },
+  {
+   "group": "channel_lower",
+   "line": 54.72,
+   "low": 55.02,
+   "close": 55.56,
    "days": 112
   }
  ],
@@ -454,16 +521,16 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 178.0,
    "low": 173.623,
-   "close": 174.61,
+   "close": 176.17,
    "days": 187
   }
  ],
  "COIN": [
   {
    "group": "descending",
-   "line": 95.84,
+   "line": 95.68,
    "low": 94.82,
-   "close": 97.168,
+   "close": 98.67,
    "days": 175
   }
  ],
@@ -472,14 +539,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 96.3,
    "low": 97.01,
-   "close": 97.192,
+   "close": 98.05,
    "days": 176
   },
   {
    "group": "channel_lower",
    "line": 96.3,
    "low": 97.01,
-   "close": 97.192,
+   "close": 98.05,
    "days": 176
   }
  ],
@@ -488,7 +555,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 33.3,
    "low": 33.48,
-   "close": 33.853,
+   "close": 33.97,
    "days": 176
   }
  ],
@@ -496,40 +563,40 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 10.5,
-   "low": 10.525,
-   "close": 10.725,
+   "low": 10.52,
+   "close": 10.73,
    "days": 109
   },
   {
    "group": "channel_lower",
    "line": 10.5,
-   "low": 10.525,
-   "close": 10.725,
+   "low": 10.52,
+   "close": 10.73,
    "days": 109
   }
  ],
  "CRM": [
   {
    "group": "ascending",
-   "line": 184.04,
+   "line": 184.21,
    "low": 180.6,
-   "close": 182.445,
+   "close": 183.38,
    "days": 115
   }
  ],
  "CVX": [
   {
    "group": "ascending",
-   "line": 211.58,
-   "low": 211.5,
-   "close": 212.49,
+   "line": 211.42,
+   "low": 211.49,
+   "close": 212.45,
    "days": 111
   },
   {
    "group": "channel_lower",
-   "line": 211.58,
-   "low": 211.5,
-   "close": 212.49,
+   "line": 211.42,
+   "low": 211.49,
+   "close": 212.45,
    "days": 111
   }
  ],
@@ -538,7 +605,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 29.36,
    "low": 29.4,
-   "close": 29.537,
+   "close": 29.55,
    "days": 194
   }
  ],
@@ -547,17 +614,8 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 78.14,
    "low": 78.04,
-   "close": 79.11,
+   "close": 79.44,
    "days": 187
-  }
- ],
- "DLB": [
-  {
-   "group": "ascending",
-   "line": 55.53,
-   "low": 54.68,
-   "close": 55.077,
-   "days": 103
   }
  ],
  "DLO": [
@@ -565,8 +623,17 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 12.16,
    "low": 12.17,
-   "close": 12.225,
+   "close": 12.25,
    "days": 141
+  }
+ ],
+ "DLB": [
+  {
+   "group": "ascending",
+   "line": 55.53,
+   "low": 54.655,
+   "close": 55.35,
+   "days": 103
   }
  ],
  "EC": [
@@ -574,7 +641,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 12.52,
    "low": 12.44,
-   "close": 12.545,
+   "close": 12.59,
    "days": 147
   }
  ],
@@ -583,7 +650,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 46.29,
    "low": 46.405,
-   "close": 46.96,
+   "close": 47.27,
    "days": 81
   }
  ],
@@ -591,31 +658,31 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 10.18,
-   "low": 10.215,
-   "close": 10.38,
+   "low": 10.195,
+   "close": 10.42,
    "days": 186
   },
   {
    "group": "channel_lower",
    "line": 10.18,
-   "low": 10.215,
-   "close": 10.38,
+   "low": 10.195,
+   "close": 10.42,
    "days": 186
   }
  ],
  "ELV": [
   {
    "group": "ascending",
-   "line": 383.19,
+   "line": 383.05,
    "low": 376.88,
-   "close": 381.725,
+   "close": 383.02,
    "days": 91
   },
   {
    "group": "channel_lower",
-   "line": 383.19,
+   "line": 383.05,
    "low": 376.88,
-   "close": 381.725,
+   "close": 383.02,
    "days": 91
   }
  ],
@@ -624,55 +691,39 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 51.33,
    "low": 51.83,
-   "close": 52.526,
+   "close": 52.57,
    "days": 176
   },
   {
    "group": "channel_lower",
    "line": 51.33,
    "low": 51.83,
-   "close": 52.526,
+   "close": 52.57,
    "days": 176
   }
  ],
  "EQNR": [
   {
    "group": "ascending",
-   "line": 39.18,
+   "line": 39.11,
    "low": 39.375,
-   "close": 39.675,
+   "close": 39.75,
    "days": 115
   },
   {
    "group": "channel_lower",
-   "line": 39.18,
+   "line": 39.11,
    "low": 39.375,
-   "close": 39.675,
+   "close": 39.75,
    "days": 115
-  }
- ],
- "FAF": [
-  {
-   "group": "descending",
-   "line": 58.55,
-   "low": 59.09,
-   "close": 59.41,
-   "days": 130
-  },
-  {
-   "group": "channel_lower",
-   "line": 58.55,
-   "low": 59.09,
-   "close": 59.41,
-   "days": 130
   }
  ],
  "FBP": [
   {
    "group": "descending",
    "line": 23.38,
-   "low": 22.94,
-   "close": 23.025,
+   "low": 22.92,
+   "close": 23.05,
    "days": 85
   }
  ],
@@ -680,24 +731,24 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 120.17,
-   "low": 121.36,
-   "close": 123.271,
+   "low": 121.34,
+   "close": 122.93,
    "days": 111
   },
   {
    "group": "channel_lower",
    "line": 120.17,
-   "low": 121.36,
-   "close": 123.271,
+   "low": 121.34,
+   "close": 122.93,
    "days": 111
   }
  ],
  "FFBC": [
   {
    "group": "descending",
-   "line": 29.08,
+   "line": 29.16,
    "low": 28.72,
-   "close": 28.88,
+   "close": 29.07,
    "days": 97
   }
  ],
@@ -706,14 +757,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 20.99,
    "low": 20.745,
-   "close": 20.821,
+   "close": 21.07,
    "days": 101
   },
   {
    "group": "channel_lower",
    "line": 20.99,
    "low": 20.745,
-   "close": 20.821,
+   "close": 21.07,
    "days": 101
   }
  ],
@@ -722,7 +773,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 24.78,
    "low": 24.65,
-   "close": 24.966,
+   "close": 25.19,
    "days": 167
   }
  ],
@@ -730,16 +781,39 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 49.78,
-   "low": 48.72,
-   "close": 48.985,
+   "low": 48.715,
+   "close": 49.25,
    "days": 144
   },
   {
    "group": "channel_lower",
    "line": 49.78,
-   "low": 48.72,
-   "close": 48.985,
+   "low": 48.715,
+   "close": 49.25,
    "days": 144
+  }
+ ],
+ "FRPT": [
+  {
+   "group": "ascending",
+   "line": 61.85,
+   "low": 62.465,
+   "close": 63.32,
+   "days": 140
+  },
+  {
+   "group": "channel_lower",
+   "line": 61.85,
+   "low": 62.465,
+   "close": 63.32,
+   "days": 140
+  },
+  {
+   "group": "channel_lower",
+   "line": 61.85,
+   "low": 62.465,
+   "close": 63.32,
+   "days": 140
   }
  ],
  "FRSH": [
@@ -747,14 +821,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 12.83,
    "low": 12.71,
-   "close": 13.212,
+   "close": 13,
    "days": 149
   },
   {
    "group": "channel_lower",
    "line": 12.83,
    "low": 12.71,
-   "close": 13.212,
+   "close": 13,
    "days": 149
   }
  ],
@@ -762,15 +836,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 66.15,
-   "low": 66.715,
-   "close": 66.749,
+   "low": 66.22,
+   "close": 66.23,
    "days": 61
   },
   {
    "group": "channel_lower",
    "line": 66.15,
-   "low": 66.715,
-   "close": 66.749,
+   "low": 66.22,
+   "close": 66.23,
    "days": 61
   }
  ],
@@ -779,7 +853,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 42.03,
    "low": 41.72,
-   "close": 42.084,
+   "close": 42.28,
    "days": 182
   }
  ],
@@ -787,15 +861,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 11.92,
-   "low": 11.9,
-   "close": 11.92,
+   "low": 11.895,
+   "close": 11.91,
    "days": 117
   },
   {
    "group": "channel_lower",
    "line": 11.92,
-   "low": 11.9,
-   "close": 11.92,
+   "low": 11.895,
+   "close": 11.91,
    "days": 117
   }
  ],
@@ -804,14 +878,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 12.81,
    "low": 12.66,
-   "close": 12.925,
+   "close": 13.09,
    "days": 170
   },
   {
    "group": "channel_lower",
    "line": 12.81,
    "low": 12.66,
-   "close": 12.925,
+   "close": 13.09,
    "days": 170
   }
  ],
@@ -819,15 +893,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 41.49,
-   "low": 40.665,
-   "close": 40.74,
+   "low": 40.645,
+   "close": 41.05,
    "days": 133
   },
   {
    "group": "channel_lower",
    "line": 41.49,
-   "low": 40.665,
-   "close": 40.74,
+   "low": 40.645,
+   "close": 41.05,
    "days": 133
   }
  ],
@@ -836,37 +910,37 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 14.06,
    "low": 13.78,
-   "close": 13.875,
+   "close": 14.03,
    "days": 107
   },
   {
    "group": "channel_lower",
    "line": 14.06,
    "low": 13.78,
-   "close": 13.875,
+   "close": 14.03,
    "days": 107
   }
  ],
  "HCA": [
   {
    "group": "ascending",
-   "line": 473.03,
+   "line": 472.74,
    "low": 460.01,
-   "close": 464.652,
+   "close": 466.82,
    "days": 103
   },
   {
    "group": "channel_lower",
-   "line": 473.03,
+   "line": 472.74,
    "low": 460.01,
-   "close": 464.652,
+   "close": 466.82,
    "days": 103
   },
   {
    "group": "channel_lower",
-   "line": 473.03,
+   "line": 472.74,
    "low": 460.01,
-   "close": 464.652,
+   "close": 466.82,
    "days": 103
   }
  ],
@@ -875,14 +949,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 29.01,
    "low": 28.515,
-   "close": 28.71,
+   "close": 28.65,
    "days": 120
   },
   {
    "group": "channel_lower",
    "line": 29.01,
    "low": 28.515,
-   "close": 28.71,
+   "close": 28.65,
    "days": 120
   }
  ],
@@ -890,15 +964,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 367.32,
-   "low": 370.85,
-   "close": 375.117,
+   "low": 368.55,
+   "close": 375.16,
    "days": 62
   },
   {
    "group": "channel_lower",
    "line": 367.32,
-   "low": 370.85,
-   "close": 375.117,
+   "low": 368.55,
+   "close": 375.16,
    "days": 62
   }
  ],
@@ -906,16 +980,25 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 27.46,
-   "low": 27.22,
-   "close": 27.279,
+   "low": 27.215,
+   "close": 27.42,
    "days": 107
   },
   {
    "group": "channel_lower",
    "line": 27.46,
-   "low": 27.22,
-   "close": 27.279,
+   "low": 27.215,
+   "close": 27.42,
    "days": 107
+  }
+ ],
+ "HSBC": [
+  {
+   "group": "descending",
+   "line": 80.1,
+   "low": 80.865,
+   "close": 81.65,
+   "days": 150
   }
  ],
  "INGR": [
@@ -923,71 +1006,103 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 87.98,
    "low": 86.35,
-   "close": 86.885,
+   "close": 87.32,
    "days": 111
   }
  ],
  "INTU": [
   {
    "group": "ascending",
-   "line": 278.14,
+   "line": 277.95,
    "low": 274.98,
-   "close": 277.85,
+   "close": 283,
    "days": 115
   },
   {
    "group": "channel_lower",
-   "line": 278.14,
+   "line": 277.95,
    "low": 274.98,
-   "close": 277.85,
+   "close": 283,
    "days": 115
+  }
+ ],
+ "JKHY": [
+  {
+   "group": "ascending",
+   "line": 154.04,
+   "low": 154.39,
+   "close": 162.39,
+   "days": 118
+  },
+  {
+   "group": "channel_lower",
+   "line": 154.04,
+   "low": 154.39,
+   "close": 162.39,
+   "days": 118
   }
  ],
  "JPM": [
   {
    "group": "descending",
-   "line": 307.74,
-   "low": 305.4,
-   "close": 308.84,
+   "line": 307.81,
+   "low": 305.38,
+   "close": 311.53,
    "days": 92
   },
   {
    "group": "ascending",
-   "line": 311.85,
-   "low": 305.4,
-   "close": 308.84,
+   "line": 312.02,
+   "low": 305.38,
+   "close": 311.53,
    "days": 187
   }
  ],
  "KEY": [
   {
    "group": "descending",
-   "line": 19.34,
+   "line": 19.41,
    "low": 18.935,
-   "close": 19.005,
+   "close": 19.27,
    "days": 144
   },
   {
    "group": "channel_lower",
-   "line": 19.34,
+   "line": 19.41,
    "low": 18.935,
-   "close": 19.005,
+   "close": 19.27,
    "days": 144
+  }
+ ],
+ "KFY": [
+  {
+   "group": "ascending",
+   "line": 70.71,
+   "low": 70.793,
+   "close": 73.16,
+   "days": 157
+  },
+  {
+   "group": "channel_lower",
+   "line": 70.71,
+   "low": 70.793,
+   "close": 73.16,
+   "days": 157
   }
  ],
  "KNX": [
   {
-   "group": "ascending",
-   "line": 60.22,
-   "low": 60.55,
-   "close": 61.49,
-   "days": 186
-  },
-  {
    "group": "channel_lower",
    "line": 60.22,
    "low": 60.55,
-   "close": 61.49,
+   "close": 61.35,
+   "days": 186
+  },
+  {
+   "group": "ascending",
+   "line": 60.22,
+   "low": 60.55,
+   "close": 61.35,
    "days": 186
   }
  ],
@@ -996,7 +1111,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 31.01,
    "low": 30.775,
-   "close": 30.83,
+   "close": 31.41,
    "days": 176
   }
  ],
@@ -1005,14 +1120,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 37.43,
    "low": 37,
-   "close": 37.724,
+   "close": 38.17,
    "days": 166
   },
   {
    "group": "channel_lower",
    "line": 37.43,
    "low": 37,
-   "close": 37.724,
+   "close": 38.17,
    "days": 166
   }
  ],
@@ -1020,29 +1135,29 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 39.59,
-   "low": 38.68,
-   "close": 38.98,
+   "low": 38.67,
+   "close": 39,
    "days": 187
   },
   {
    "group": "descending",
    "line": 38.85,
-   "low": 38.68,
-   "close": 38.98,
+   "low": 38.67,
+   "close": 39,
    "days": 95
   },
   {
    "group": "channel_lower",
    "line": 39.59,
-   "low": 38.68,
-   "close": 38.98,
+   "low": 38.67,
+   "close": 39,
    "days": 187
   },
   {
    "group": "channel_lower",
    "line": 38.85,
-   "low": 38.68,
-   "close": 38.98,
+   "low": 38.67,
+   "close": 39,
    "days": 95
   }
  ],
@@ -1050,8 +1165,8 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "horizontal",
    "line": 190.0,
-   "low": 185.51,
-   "close": 188.43,
+   "low": 185.5,
+   "close": 188.965,
    "days": 190
   }
  ],
@@ -1060,7 +1175,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 45.0,
    "low": 45.03,
-   "close": 45.73,
+   "close": 45.55,
    "days": 141
   }
  ],
@@ -1069,14 +1184,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 254.9,
    "low": 255.1,
-   "close": 260.601,
+   "close": 262.81,
    "days": 115
   },
   {
    "group": "channel_lower",
    "line": 254.9,
    "low": 255.1,
-   "close": 260.601,
+   "close": 262.81,
    "days": 115
   }
  ],
@@ -1085,14 +1200,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 423.05,
    "low": 424.45,
-   "close": 429.39,
+   "close": 432.09,
    "days": 62
   },
   {
    "group": "channel_lower",
    "line": 423.05,
    "low": 424.45,
-   "close": 429.39,
+   "close": 432.09,
    "days": 62
   }
  ],
@@ -1101,14 +1216,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 61.54,
    "low": 61.79,
-   "close": 61.85,
+   "close": 61.895,
    "days": 109
   },
   {
    "group": "channel_lower",
    "line": 61.54,
    "low": 61.79,
-   "close": 61.85,
+   "close": 61.895,
    "days": 109
   }
  ],
@@ -1116,8 +1231,8 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 67.25,
-   "low": 66.42,
-   "close": 67.194,
+   "low": 66.4,
+   "close": 68.31,
    "days": 61
   }
  ],
@@ -1126,7 +1241,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 164.65,
    "low": 165.37,
-   "close": 167.77,
+   "close": 168.5,
    "days": 187
   }
  ],
@@ -1135,14 +1250,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 26.41,
    "low": 26.335,
-   "close": 26.445,
+   "close": 26.44,
    "days": 130
   },
   {
    "group": "channel_lower",
    "line": 26.41,
    "low": 26.335,
-   "close": 26.445,
+   "close": 26.44,
    "days": 130
   }
  ],
@@ -1151,8 +1266,17 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 32.03,
    "low": 31.36,
-   "close": 31.7,
+   "close": 31.77,
    "days": 111
+  }
+ ],
+ "NESR": [
+  {
+   "group": "horizontal",
+   "line": 19.01,
+   "low": 18.81,
+   "close": 20.03,
+   "days": 186
   }
  ],
  "NNN": [
@@ -1167,16 +1291,16 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
  "OMF": [
   {
    "group": "ascending",
-   "line": 54.73,
-   "low": 54.04,
-   "close": 54.2,
+   "line": 54.82,
+   "low": 54.02,
+   "close": 55.07,
    "days": 144
   },
   {
    "group": "channel_lower",
-   "line": 54.73,
-   "low": 54.04,
-   "close": 54.2,
+   "line": 54.82,
+   "low": 54.02,
+   "close": 55.07,
    "days": 144
   }
  ],
@@ -1184,15 +1308,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 30.69,
-   "low": 30.39,
-   "close": 30.67,
+   "low": 30.295,
+   "close": 30.93,
    "days": 61
   },
   {
    "group": "channel_lower",
    "line": 30.69,
-   "low": 30.39,
-   "close": 30.67,
+   "low": 30.295,
+   "close": 30.93,
    "days": 61
   }
  ],
@@ -1201,7 +1325,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 22.52,
    "low": 22.32,
-   "close": 22.796,
+   "close": 22.735,
    "days": 96
   }
  ],
@@ -1210,14 +1334,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 60.82,
    "low": 60.74,
-   "close": 61.28,
+   "close": 61.21,
    "days": 111
   },
   {
    "group": "channel_lower",
    "line": 60.82,
    "low": 60.74,
-   "close": 61.28,
+   "close": 61.21,
    "days": 111
   }
  ],
@@ -1226,7 +1350,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 25.62,
    "low": 25.84,
-   "close": 26.195,
+   "close": 26.23,
    "days": 161
   }
  ],
@@ -1235,7 +1359,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 66.14,
    "low": 66.76,
-   "close": 67.16,
+   "close": 67.37,
    "days": 182
   }
  ],
@@ -1244,7 +1368,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 16.01,
    "low": 15.99,
-   "close": 16.325,
+   "close": 16.35,
    "days": 111
   }
  ],
@@ -1253,24 +1377,8 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 105.84,
    "low": 106.38,
-   "close": 108.135,
+   "close": 108.41,
    "days": 181
-  }
- ],
- "PNFP": [
-  {
-   "group": "descending",
-   "line": 90.32,
-   "low": 90.275,
-   "close": 90.65,
-   "days": 96
-  },
-  {
-   "group": "channel_lower",
-   "line": 90.32,
-   "low": 90.275,
-   "close": 90.65,
-   "days": 96
   }
  ],
  "PNC": [
@@ -1278,8 +1386,24 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 210.94,
    "low": 207.46,
-   "close": 208.455,
+   "close": 209.59,
    "days": 182
+  }
+ ],
+ "PNFP": [
+  {
+   "group": "descending",
+   "line": 90.32,
+   "low": 90.27,
+   "close": 91.34,
+   "days": 96
+  },
+  {
+   "group": "channel_lower",
+   "line": 90.32,
+   "low": 90.27,
+   "close": 91.34,
+   "days": 96
   }
  ],
  "PRM": [
@@ -1287,7 +1411,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 28.03,
    "low": 27.86,
-   "close": 28.315,
+   "close": 28.7,
    "days": 181
   }
  ],
@@ -1296,22 +1420,38 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 118.66,
    "low": 116.54,
-   "close": 117.19,
+   "close": 117.51,
    "days": 186
   },
   {
    "group": "channel_lower",
    "line": 118.66,
    "low": 116.54,
-   "close": 117.19,
+   "close": 117.51,
    "days": 186
   },
   {
    "group": "channel_lower",
    "line": 118.66,
    "low": 116.54,
-   "close": 117.19,
+   "close": 117.51,
    "days": 186
+  }
+ ],
+ "RGEN": [
+  {
+   "group": "ascending",
+   "line": 171.17,
+   "low": 170.37,
+   "close": 182.52,
+   "days": 142
+  },
+  {
+   "group": "channel_lower",
+   "line": 171.17,
+   "low": 170.37,
+   "close": 182.52,
+   "days": 142
   }
  ],
  "RJF": [
@@ -1319,14 +1459,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 158.21,
    "low": 157.51,
-   "close": 159.03,
+   "close": 160.03,
    "days": 133
   },
   {
    "group": "channel_lower",
    "line": 158.21,
    "low": 157.51,
-   "close": 159.03,
+   "close": 160.03,
    "days": 133
   }
  ],
@@ -1334,22 +1474,22 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 236.3,
-   "low": 237.908,
-   "close": 240.51,
+   "low": 237.33,
+   "close": 239.31,
    "days": 131
   },
   {
    "group": "channel_lower",
    "line": 236.3,
-   "low": 237.908,
-   "close": 240.51,
+   "low": 237.33,
+   "close": 239.31,
    "days": 131
   },
   {
    "group": "channel_lower",
    "line": 236.3,
-   "low": 237.908,
-   "close": 240.51,
+   "low": 237.33,
+   "close": 239.31,
    "days": 131
   }
  ],
@@ -1358,14 +1498,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 36.81,
    "low": 36.695,
-   "close": 37.005,
+   "close": 37.23,
    "days": 107
   },
   {
    "group": "channel_lower",
    "line": 36.81,
    "low": 36.695,
-   "close": 37.005,
+   "close": 37.23,
    "days": 107
   }
  ],
@@ -1373,73 +1513,89 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 73.84,
-   "low": 72.32,
-   "close": 73.16,
+   "low": 72.02,
+   "close": 74.63,
    "days": 181
   },
   {
    "group": "channel_lower",
    "line": 73.84,
-   "low": 72.32,
-   "close": 73.16,
+   "low": 72.02,
+   "close": 74.63,
    "days": 181
   }
  ],
  "SAP": [
   {
    "group": "ascending",
-   "line": 205.78,
-   "low": 206.49,
-   "close": 208.62,
+   "line": 205.95,
+   "low": 206.47,
+   "close": 209.07,
    "days": 96
   },
   {
    "group": "channel_lower",
-   "line": 205.78,
-   "low": 206.49,
-   "close": 208.62,
+   "line": 205.95,
+   "low": 206.47,
+   "close": 209.07,
    "days": 96
+  }
+ ],
+ "SCHW": [
+  {
+   "group": "ascending",
+   "line": 88.95,
+   "low": 89.01,
+   "close": 94.17,
+   "days": 134
+  },
+  {
+   "group": "channel_lower",
+   "line": 88.95,
+   "low": 89.01,
+   "close": 94.17,
+   "days": 134
   }
  ],
  "SF": [
   {
    "group": "descending",
    "line": 64.61,
-   "low": 65.15,
-   "close": 66.12,
+   "low": 65.14,
+   "close": 66.44,
    "days": 182
   },
   {
    "group": "channel_lower",
    "line": 64.61,
-   "low": 65.15,
-   "close": 66.12,
+   "low": 65.14,
+   "close": 66.44,
    "days": 182
-  }
- ],
- "SFBS": [
-  {
-   "group": "descending",
-   "line": 36.25,
-   "low": 36.5,
-   "close": 36.813,
-   "days": 107
-  },
-  {
-   "group": "channel_lower",
-   "line": 36.25,
-   "low": 36.5,
-   "close": 36.813,
-   "days": 107
   }
  ],
  "SLM": [
   {
    "group": "descending",
-   "line": 15.45,
+   "line": 15.47,
    "low": 15.28,
-   "close": 15.56,
+   "close": 16.02,
    "days": 194
+  }
+ ],
+ "SMCI": [
+  {
+   "group": "descending",
+   "line": 20.68,
+   "low": 20.764,
+   "close": 22.34,
+   "days": 99
+  },
+  {
+   "group": "channel_lower",
+   "line": 20.68,
+   "low": 20.764,
+   "close": 22.34,
+   "days": 99
   }
  ],
  "SNDR": [
@@ -1447,8 +1603,24 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 28.04,
    "low": 27.81,
-   "close": 28.15,
+   "close": 28.3,
    "days": 182
+  }
+ ],
+ "SPCX": [
+  {
+   "group": "ascending",
+   "line": 130.92,
+   "low": 127.98,
+   "close": 135.125,
+   "days": 164
+  },
+  {
+   "group": "channel_lower",
+   "line": 130.92,
+   "low": 127.98,
+   "close": 135.125,
+   "days": 164
   }
  ],
  "SONY": [
@@ -1456,46 +1628,30 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 25.98,
    "low": 25.79,
-   "close": 25.832,
+   "close": 25.9,
    "days": 115
-  }
- ],
- "SPCX": [
-  {
-   "group": "ascending",
-   "line": 131.34,
-   "low": 127.99,
-   "close": 133.23,
-   "days": 165
-  },
-  {
-   "group": "channel_lower",
-   "line": 131.34,
-   "low": 127.99,
-   "close": 133.23,
-   "days": 165
   }
  ],
  "SPNT": [
   {
    "group": "ascending",
    "line": 26.34,
-   "low": 26.558,
-   "close": 26.697,
+   "low": 26.43,
+   "close": 26.78,
    "days": 130
   },
   {
    "group": "channel_lower",
    "line": 26.34,
-   "low": 26.558,
-   "close": 26.697,
+   "low": 26.43,
+   "close": 26.78,
    "days": 130
   },
   {
    "group": "channel_lower",
    "line": 26.34,
-   "low": 26.558,
-   "close": 26.697,
+   "low": 26.43,
+   "close": 26.78,
    "days": 130
   }
  ],
@@ -1503,32 +1659,41 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 139.37,
-   "low": 139.28,
-   "close": 140.463,
+   "low": 139.27,
+   "close": 142.16,
    "days": 181
   },
   {
    "group": "channel_lower",
    "line": 139.37,
-   "low": 139.28,
-   "close": 140.463,
+   "low": 139.27,
+   "close": 142.16,
    "days": 181
   }
  ],
  "SSL": [
   {
    "group": "ascending",
-   "line": 12.18,
+   "line": 11.88,
    "low": 11.89,
-   "close": 11.955,
-   "days": 197
+   "close": 12.02,
+   "days": 111
   },
   {
    "group": "channel_lower",
-   "line": 12.18,
+   "line": 11.88,
    "low": 11.89,
-   "close": 11.955,
-   "days": 197
+   "close": 12.02,
+   "days": 111
+  }
+ ],
+ "STT": [
+  {
+   "group": "ascending",
+   "line": 157.79,
+   "low": 159.37,
+   "close": 162.95,
+   "days": 190
   }
  ],
  "STWD": [
@@ -1536,38 +1701,24 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 10.81,
    "low": 10.6,
-   "close": 10.905,
+   "close": 10.85,
    "days": 195
   },
   {
    "group": "channel_lower",
    "line": 10.81,
    "low": 10.6,
-   "close": 10.905,
+   "close": 10.85,
    "days": 195
   }
  ],
- "SWKS": [
+ "SYF": [
   {
-   "group": "ascending",
-   "line": 78.14,
-   "low": 76.232,
-   "close": 77.32,
-   "days": 103
-  },
-  {
-   "group": "channel_lower",
-   "line": 78.14,
-   "low": 76.232,
-   "close": 77.32,
-   "days": 103
-  },
-  {
-   "group": "channel_lower",
-   "line": 78.14,
-   "low": 76.232,
-   "close": 77.32,
-   "days": 103
+   "group": "descending",
+   "line": 66.95,
+   "low": 65.23,
+   "close": 65.85,
+   "days": 140
   }
  ],
  "TD": [
@@ -1575,7 +1726,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 110.61,
    "low": 111.5,
-   "close": 112.858,
+   "close": 113.38,
    "days": 107
   }
  ],
@@ -1584,7 +1735,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 137.45,
    "low": 133.52,
-   "close": 137.921,
+   "close": 139.53,
    "days": 114
   }
  ],
@@ -1593,28 +1744,28 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 39.68,
    "low": 38.75,
-   "close": 39.305,
+   "close": 39.32,
    "days": 98
   },
   {
    "group": "channel_lower",
    "line": 39.68,
    "low": 38.75,
-   "close": 39.305,
+   "close": 39.32,
    "days": 98
   }
  ],
  "TFSL": [
   {
    "group": "descending",
-   "line": 14.94,
+   "line": 14.92,
    "low": 14.68,
    "close": 14.91,
    "days": 83
   },
   {
    "group": "channel_lower",
-   "line": 14.94,
+   "line": 14.92,
    "low": 14.68,
    "close": 14.91,
    "days": 83
@@ -1625,14 +1776,14 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 273.53,
    "low": 273.96,
-   "close": 276.127,
+   "close": 275.69,
    "days": 130
   },
   {
    "group": "channel_lower",
    "line": 273.53,
    "low": 273.96,
-   "close": 276.127,
+   "close": 275.69,
    "days": 130
   }
  ],
@@ -1640,15 +1791,15 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "descending",
    "line": 33.95,
-   "low": 33.25,
-   "close": 33.59,
+   "low": 33.24,
+   "close": 33.85,
    "days": 106
   },
   {
    "group": "channel_lower",
    "line": 33.95,
-   "low": 33.25,
-   "close": 33.59,
+   "low": 33.24,
+   "close": 33.85,
    "days": 106
   }
  ],
@@ -1657,39 +1808,39 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "horizontal",
    "line": 63.06,
    "low": 63.59,
-   "close": 63.69,
+   "close": 64.1,
    "days": 130
   },
   {
    "group": "channel_lower",
    "line": 63.06,
    "low": 63.59,
-   "close": 63.69,
+   "close": 64.1,
    "days": 130
   }
  ],
  "TROW": [
   {
    "group": "ascending",
-   "line": 101.98,
-   "low": 100.917,
-   "close": 101.57,
+   "line": 102.03,
+   "low": 100.85,
+   "close": 101.325,
    "days": 181
   },
   {
    "group": "channel_lower",
-   "line": 101.98,
-   "low": 100.917,
-   "close": 101.57,
+   "line": 102.03,
+   "low": 100.85,
+   "close": 101.325,
    "days": 181
   }
  ],
  "TSLA": [
   {
    "group": "ascending",
-   "line": 352.61,
-   "low": 351.944,
-   "close": 358.995,
+   "line": 352.03,
+   "low": 351.93,
+   "close": 364.7,
    "days": 92
   }
  ],
@@ -1697,26 +1848,26 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "horizontal",
    "line": 185.0,
-   "low": 183.03,
-   "close": 185.46,
+   "low": 182.97,
+   "close": 184.47,
    "days": 135
   }
  ],
  "TXCP": [
   {
    "group": "horizontal",
-   "line": 89.17,
-   "low": 88.54,
-   "close": 89.59,
+   "line": 88.58,
+   "low": 88.27,
+   "close": 88.52,
    "days": 187
   }
  ],
  "UBER": [
   {
    "group": "descending",
-   "line": 63.2,
+   "line": 63.15,
    "low": 61.69,
-   "close": 61.972,
+   "close": 62.38,
    "days": 176
   }
  ],
@@ -1725,8 +1876,24 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 43.87,
    "low": 43.89,
-   "close": 44.19,
+   "close": 44.4,
    "days": 176
+  }
+ ],
+ "UCB": [
+  {
+   "group": "ascending",
+   "line": 33.65,
+   "low": 32.73,
+   "close": 33.01,
+   "days": 187
+  },
+  {
+   "group": "channel_lower",
+   "line": 33.65,
+   "low": 32.73,
+   "close": 33.01,
+   "days": 187
   }
  ],
  "USB": [
@@ -1734,31 +1901,8 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 56.34,
    "low": 55.37,
-   "close": 55.67,
+   "close": 56.01,
    "days": 144
-  }
- ],
- "VG": [
-  {
-   "group": "ascending",
-   "line": 11.69,
-   "low": 11.435,
-   "close": 11.465,
-   "days": 115
-  },
-  {
-   "group": "channel_lower",
-   "line": 11.69,
-   "low": 11.435,
-   "close": 11.465,
-   "days": 115
-  },
-  {
-   "group": "channel_lower",
-   "line": 11.69,
-   "low": 11.435,
-   "close": 11.465,
-   "days": 115
   }
  ],
  "VIST": [
@@ -1766,7 +1910,7 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "descending",
    "line": 48.31,
    "low": 48.539,
-   "close": 49.035,
+   "close": 49.24,
    "days": 147
   }
  ],
@@ -1774,22 +1918,22 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
   {
    "group": "ascending",
    "line": 96.72,
-   "low": 95.82,
-   "close": 96.51,
+   "low": 95.69,
+   "close": 95.84,
    "days": 148
   },
   {
    "group": "channel_lower",
    "line": 96.72,
-   "low": 95.82,
-   "close": 96.51,
+   "low": 95.69,
+   "close": 95.84,
    "days": 148
   },
   {
    "group": "channel_lower",
    "line": 96.72,
-   "low": 95.82,
-   "close": 96.51,
+   "low": 95.69,
+   "close": 95.84,
    "days": 148
   }
  ],
@@ -1798,15 +1942,47 @@ https://finviz.com/screener.ashx?v=210&t=UBER,UBS,USB,VG,VIST,VOYA,WFC
    "group": "ascending",
    "line": 80.22,
    "low": 78.41,
-   "close": 78.99,
+   "close": 79.4,
    "days": 141
   },
   {
    "group": "channel_lower",
    "line": 80.22,
    "low": 78.41,
-   "close": 78.99,
+   "close": 79.4,
    "days": 141
+  }
+ ],
+ "WLK": [
+  {
+   "group": "descending",
+   "line": 57.59,
+   "low": 58.15,
+   "close": 60.38,
+   "days": 111
+  },
+  {
+   "group": "channel_lower",
+   "line": 57.59,
+   "low": 58.15,
+   "close": 60.38,
+   "days": 111
+  }
+ ],
+ "ZION": [
+  {
+   "group": "horizontal",
+   "line": 60.0,
+   "low": 58.4,
+   "close": 59.45,
+   "days": 142
+  },
+  {
+   "group": "channel_lower",
+   "line": 60.0,
+   "low": 58.4,
+   "close": 59.45,
+   "days": 142
   }
  ]
 }
