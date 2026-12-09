@@ -8,6 +8,7 @@
   MIN_LINE_DAYS  אורך מינימלי של הקו בימי מסחר (ברירת מחדל 60)
   TOUCH_ABOVE    כמה מעל הקו ה-Low של הנר עדיין נחשב נגיעה (1.01 = 1%)
   TOUCH_BELOW    כמה מתחת לקו (0.97 = 3%)
+  סגירה: מעל הקו בלי תקרה, או עד 2% מתחתיו.
   MODE           daily (ברירת מחדל) או prejump (ניסוי: נר ירוק/פטיש, סטופ עד 2%)
 """
 import os
@@ -119,19 +120,34 @@ def classify(kind, y1, y2):
     return "horizontal"
 
 
+def is_preopen_bar(ts):
+    """True אם הנר האחרון הוא של היום (שעון ניו יורק) והמסחר עוד לא נפתח."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    ny = datetime.now(ZoneInfo("America/New_York"))
+    bar_day = datetime.fromtimestamp(ts, timezone.utc).date()
+    return bar_day == ny.date() and (ny.hour * 60 + ny.minute) < 570
+
+
 def analyze(j):
     """מקבל את תשובת ה-API ומחזיר רשימת התאמות (בדרך כלל אחת או ריקה)."""
     pats = j.get("patterns") or []
     vmin, vmax = j.get("patternsMinRange"), j.get("patternsMaxRange")
     if not pats or vmin is None or vmax is None or not j.get("close"):
         return []
-    O, Hi, L, C = j["open"][-1], j["high"][-1], j["low"][-1], j["close"][-1]
+    n = len(j["close"]) - 1
+    x_now = X_NOW
+    # לפני פתיחת המסחר Finviz כבר פותח נר של היום מהפרה-מרקט: מתעלמים ממנו
+    if is_preopen_bar(j["date"][n]):
+        n -= 1
+        x_now -= PX_PER_DAY
+    O, L, C = j["open"][n], j["low"][n], j["close"][n]
     hits = []
     for kind, x1, y1, x2, y2 in candidate_lines(pats):
-        days = (X_NOW - x1) / PX_PER_DAY
+        days = (x_now - x1) / PX_PER_DAY
         if days < MIN_LINE_DAYS:
             continue
-        lv = line_value(y_at(x1, y1, x2, y2, X_NOW), vmin, vmax)
+        lv = line_value(y_at(x1, y1, x2, y2, x_now), vmin, vmax)
         if not (lv * TOUCH_BELOW <= L <= lv * TOUCH_ABOVE):
             continue
         if MODE == "prejump":
@@ -144,7 +160,8 @@ def analyze(j):
                     and (green or hammer) and (C - stop) / C <= 0.02):
                 continue
         else:
-            if not (lv * 0.98 <= C <= lv * 1.03):
+            # נגיעה בקו + סגירה מעליו (בלי תקרה) או מעט מתחתיו (עד 2%)
+            if C < lv * 0.98:
                 continue
         hits.append({"group": classify(kind, y1, y2), "line": round(lv, 2),
                      "low": L, "close": C, "days": round(days)})
