@@ -1,70 +1,122 @@
-USD/ILS = 3.3867
+USD/ILS = 3.3879
 TASE equities from Yahoo screener: 1538
-Passed filters (cap>2B$, price>10$, avgvol>500K): 6
-  fail CYBR.TA cap=370.9B$ price=451.77$ avgvol=62,662
-  PASS TEVA.TA cap=45.41B$ price=38.92$ avgvol=1,439,862
-  fail ESLT.TA cap=38.12B$ price=813.18$ avgvol=67,044
-  PASS LUMI.TA cap=32.17B$ price=21.91$ avgvol=3,025,362
-  PASS POLI.TA cap=28.36B$ price=21.77$ avgvol=2,698,131
-  PASS MZTF.TA cap=16.34B$ price=62.69$ avgvol=503,885
-  fail TSEM.TA cap=14.52B$ price=127.94$ avgvol=365,065
-  PASS PHOE.TA cap=13.24B$ price=52.44$ avgvol=706,845
-  fail AZRG.TA cap=12.61B$ price=101.31$ avgvol=103,678
-  fail HARL.TA cap=11.26B$ price=54.8$ avgvol=395,395
-  fail DSCT.TA cap=11.09B$ price=9.06$ avgvol=3,406,895
-  fail ENLT.TA cap=10.72B$ price=76.59$ avgvol=426,821
-  fail OPCE.TA cap=10.67B$ price=34.4$ avgvol=399,786
-  fail MMHD.TA cap=9.77B$ price=156.41$ avgvol=91,569
-  fail NVMI.TA cap=9.64B$ price=303.1$ avgvol=78,694
-  fail MGDL.TA cap=6.87B$ price=6.48$ avgvol=2,813,564
-  fail CLIS.TA cap=6.84B$ price=84.63$ avgvol=279,816
-  fail FIBI.TA cap=6.18B$ price=61.59$ avgvol=184,684
-  fail BEZQ.TA cap=6.04B$ price=2.2$ avgvol=6,557,227
-  fail MLSR.TA cap=6.0B$ price=125.7$ avgvol=54,311
-  fail NWMD.TA cap=5.86B$ price=4.99$ avgvol=1,009,315
-  fail ORA.TA cap=5.8B$ price=83.98$ avgvol=96,397
-  fail ICL.TA cap=5.77B$ price=4.47$ avgvol=2,166,763
-  fail NXSN.TA cap=5.63B$ price=60.74$ avgvol=476,555
-  fail BIG.TA cap=5.56B$ price=214.6$ avgvol=41,097
-  fail MGOR.TA cap=5.36B$ price=140.46$ avgvol=80,998
-  fail NICE.TA cap=4.88B$ price=85.04$ avgvol=142,350
-  PASS DORL.TA cap=4.51B$ price=19.97$ avgvol=943,718
-  fail SPEN.TA cap=4.42B$ price=12.32$ avgvol=477,934
-  fail NVPT.TA cap=4.19B$ price=33.22$ avgvol=259,177
-  fail DLEKG.TA cap=4.16B$ price=22.92$ avgvol=248,107
-  fail STRS.TA cap=3.99B$ price=34.02$ avgvol=139,075
-  fail CAMT.TA cap=3.97B$ price=85.07$ avgvol=138,534
-  fail ELAL.TA cap=3.89B$ price=6.56$ avgvol=2,962,491
-  fail TASE.TA cap=3.81B$ price=41.04$ avgvol=484,541
-  fail ENRG.TA cap=3.71B$ price=6.2$ avgvol=988,866
-  fail FTAL.TA cap=3.52B$ price=213.3$ avgvol=19,805
-  fail MTRX.TA cap=3.42B$ price=36.91$ avgvol=168,007
-  fail KEN.TA cap=3.39B$ price=64.99$ avgvol=97,340
-  fail SKBN.TA cap=3.3B$ price=5.66$ avgvol=751,442
-  fail MVNE.TA cap=3.01B$ price=4.15$ avgvol=963,129
-  fail AMOT.TA cap=2.82B$ price=5.71$ avgvol=779,921
-  fail FIBIH.TA cap=2.82B$ price=79.58$ avgvol=40,222
-  fail MTAV.TA cap=2.75B$ price=31.98$ avgvol=159,095
-  fail ELTR.TA cap=2.71B$ price=35.29$ avgvol=99,549
-  fail PAZ.TA cap=2.7B$ price=250.69$ avgvol=20,492
-  fail TDHR.TA cap=2.68B$ price=52.91$ avgvol=91,842
-  fail DIMRI.TA cap=2.65B$ price=114.92$ avgvol=61,292
-  fail ISRO.TA cap=2.44B$ price=40.51$ avgvol=29,332
-  fail BSEN.TA cap=2.44B$ price=254.97$ avgvol=25,302
-  fail GVYM.TA cap=2.43B$ price=11.0$ avgvol=198,552
-  fail MSKE.TA cap=2.34B$ price=3.17$ avgvol=1,172,952
-  fail AFPR.TA cap=2.33B$ price=55.72$ avgvol=21,088
-  fail SAE.TA cap=2.3B$ price=8.63$ avgvol=1,007,683
-  fail VRDS.TA cap=2.17B$ price=14.14$ avgvol=227,132
-  fail PTNR.TA cap=2.0B$ price=10.65$ avgvol=401,928
-  fail FORTY.TA cap=1.96B$ price=128.09$ avgvol=19,140
-  fail ALHE.TA cap=1.92B$ price=8.47$ avgvol=643,492
-  fail ARPT.TA cap=1.91B$ price=18.4$ avgvol=167,988
-  fail NYAX.TA cap=1.89B$ price=49.75$ avgvol=109,811
+Passed filters (cap>500M$, avg daily value>1M$, price>1 ILS): 112
+  PASS CYBR.TA cap=370.04B$ price=450.72$ avg_value=21.7M$
+  PASS TEVA.TA cap=45.39B$ price=38.9$ avg_value=54.7M$
+  PASS ESLT.TA cap=38.08B$ price=812.3$ avg_value=45.3M$
+  PASS LUMI.TA cap=32.17B$ price=21.91$ avg_value=65.9M$
+  PASS POLI.TA cap=28.36B$ price=21.77$ avg_value=59.4M$
+  PASS MZTF.TA cap=16.34B$ price=62.69$ avg_value=32.7M$
+  PASS TSEM.TA cap=14.51B$ price=127.84$ avg_value=55.6M$
+  PASS PHOE.TA cap=13.27B$ price=52.57$ avg_value=36.2M$
+  PASS AZRG.TA cap=12.61B$ price=101.3$ avg_value=10.7M$
+  PASS HARL.TA cap=11.27B$ price=54.87$ avg_value=21.7M$
+  PASS DSCT.TA cap=11.09B$ price=9.06$ avg_value=32.5M$
+  PASS OPCE.TA cap=10.64B$ price=34.3$ avg_value=11.3M$
+  PASS ENLT.TA cap=10.32B$ price=73.79$ avg_value=27.6M$
+  PASS MMHD.TA cap=9.78B$ price=156.5$ avg_value=13.8M$
+  PASS NVMI.TA cap=9.62B$ price=302.58$ avg_value=24.0M$
+  PASS MGDL.TA cap=6.86B$ price=6.48$ avg_value=16.0M$
+  PASS CLIS.TA cap=6.85B$ price=84.74$ avg_value=22.8M$
+  PASS FIBI.TA cap=6.16B$ price=61.45$ avg_value=12.1M$
+  PASS BEZQ.TA cap=6.04B$ price=2.2$ avg_value=13.8M$
+  PASS MLSR.TA cap=5.98B$ price=125.45$ avg_value=6.4M$
+  PASS NWMD.TA cap=5.86B$ price=4.99$ avg_value=4.9M$
+  PASS ORA.TA cap=5.8B$ price=83.92$ avg_value=8.1M$
+  PASS NXSN.TA cap=5.63B$ price=60.72$ avg_value=27.5M$
+  PASS BIG.TA cap=5.56B$ price=214.68$ avg_value=8.4M$
+  PASS MGOR.TA cap=5.35B$ price=140.35$ avg_value=11.0M$
+  PASS NICE.TA cap=4.88B$ price=85.07$ avg_value=13.6M$
+  PASS DORL.TA cap=4.48B$ price=19.84$ avg_value=15.5M$
+  PASS SPEN.TA cap=4.41B$ price=12.29$ avg_value=5.7M$
+  PASS NVPT.TA cap=4.17B$ price=33.06$ avg_value=9.0M$
+  PASS DLEKG.TA cap=4.16B$ price=22.91$ avg_value=6.0M$
+  PASS STRS.TA cap=3.99B$ price=34.0$ avg_value=4.7M$
+  PASS CAMT.TA cap=3.97B$ price=84.89$ avg_value=14.6M$
+  PASS ELAL.TA cap=3.89B$ price=6.55$ avg_value=17.1M$
+  PASS TASE.TA cap=3.8B$ price=41.03$ avg_value=19.9M$
+  PASS ENRG.TA cap=3.69B$ price=6.16$ avg_value=5.5M$
+  PASS FTAL.TA cap=3.51B$ price=212.96$ avg_value=3.8M$
+  PASS MTRX.TA cap=3.42B$ price=36.9$ avg_value=5.4M$
+  PASS KEN.TA cap=3.37B$ price=64.76$ avg_value=5.6M$
+  PASS SKBN.TA cap=3.3B$ price=5.66$ avg_value=3.9M$
+  PASS MVNE.TA cap=3.0B$ price=4.15$ avg_value=3.7M$
+  PASS FIBIH.TA cap=2.82B$ price=79.43$ avg_value=3.4M$
+  PASS AMOT.TA cap=2.82B$ price=5.7$ avg_value=4.3M$
+  PASS MTAV.TA cap=2.76B$ price=32.03$ avg_value=5.2M$
+  PASS ELTR.TA cap=2.7B$ price=35.27$ avg_value=3.2M$
+  PASS PAZ.TA cap=2.7B$ price=250.6$ avg_value=5.0M$
+  PASS TDHR.TA cap=2.67B$ price=52.78$ avg_value=4.5M$
+  PASS DIMRI.TA cap=2.65B$ price=115.12$ avg_value=6.7M$
+  PASS ISRO.TA cap=2.43B$ price=40.5$ avg_value=1.2M$
+  PASS BSEN.TA cap=2.43B$ price=254.58$ avg_value=5.7M$
+  PASS GVYM.TA cap=2.42B$ price=10.98$ avg_value=2.2M$
+  PASS MSKE.TA cap=2.34B$ price=3.16$ avg_value=3.3M$
+  PASS AFPR.TA cap=2.33B$ price=55.7$ avg_value=1.1M$
+  PASS SAE.TA cap=2.3B$ price=8.61$ avg_value=9.8M$
+  PASS VRDS.TA cap=2.18B$ price=14.17$ avg_value=3.2M$
+  PASS PTNR.TA cap=2.0B$ price=10.63$ avg_value=4.1M$
+  PASS FORTY.TA cap=1.96B$ price=127.63$ avg_value=2.1M$
+  PASS ALHE.TA cap=1.92B$ price=8.49$ avg_value=5.4M$
+  PASS ARPT.TA cap=1.91B$ price=18.37$ avg_value=2.7M$
+  PASS ILCO.TA cap=1.9B$ price=24.61$ avg_value=2.8M$
+  PASS NYAX.TA cap=1.89B$ price=49.68$ avg_value=4.9M$
+  PASS DELG.TA cap=1.84B$ price=70.25$ avg_value=1.3M$
+  PASS CEL.TA cap=1.81B$ price=10.7$ avg_value=3.3M$
+  PASS HLAN.TA cap=1.79B$ price=77.92$ avg_value=3.8M$
+  PASS NOFR.TA cap=1.78B$ price=44.81$ avg_value=8.3M$
+  PASS RATI.TA cap=1.78B$ price=1.58$ avg_value=2.4M$
+  PASS ECNR.TA cap=1.77B$ price=22.89$ avg_value=3.3M$
+  PASS ONE.TA cap=1.74B$ price=23.6$ avg_value=2.7M$
+  PASS GNRS.TA cap=1.72B$ price=0.74$ avg_value=4.9M$
+  PASS ASHG.TA cap=1.72B$ price=15.45$ avg_value=2.2M$
+  PASS ORL.TA cap=1.7B$ price=0.54$ avg_value=6.3M$
+  PASS TRPZ.TA cap=1.65B$ price=15.09$ avg_value=4.3M$
+  PASS IBI.TA cap=1.62B$ price=114.08$ avg_value=1.9M$
+  PASS ISRA.TA cap=1.56B$ price=0.6$ avg_value=2.5M$
+  PASS MAXO.TA cap=1.55B$ price=11.04$ avg_value=3.5M$
+  PASS ISCN.TA cap=1.54B$ price=3.57$ avg_value=4.4M$
+  PASS AURA.TA cap=1.53B$ price=5.4$ avg_value=2.6M$
+  PASS ENOG.TA cap=1.5B$ price=8.13$ avg_value=2.0M$
+  PASS KSTN.TA cap=1.49B$ price=6.93$ avg_value=2.4M$
+  PASS RMLI.TA cap=1.45B$ price=105.49$ avg_value=2.2M$
+  PASS FOX.TA cap=1.41B$ price=101.18$ avg_value=1.9M$
+  PASS RIT1.TA cap=1.36B$ price=6.72$ avg_value=3.5M$
+  PASS AYAL.TA cap=1.36B$ price=47.85$ avg_value=3.3M$
+  PASS INRM.TA cap=1.27B$ price=8.52$ avg_value=2.0M$
+  PASS IES.TA cap=1.25B$ price=214.53$ avg_value=2.0M$
+  PASS ISCD.TA cap=1.23B$ price=3.5$ avg_value=3.7M$
+  PASS IDIN.TA cap=1.22B$ price=82.77$ avg_value=2.0M$
+  PASS DNYA.TA cap=1.21B$ price=36.69$ avg_value=2.1M$
+  PASS EQTL.TA cap=1.19B$ price=32.38$ avg_value=1.4M$
+  PASS RMON.TA cap=1.14B$ price=28.96$ avg_value=3.8M$
+  PASS LAHAV.TA cap=1.14B$ price=3.68$ avg_value=1.1M$
+  PASS AFHL.TA cap=1.11B$ price=183.68$ avg_value=1.6M$
+  PASS SCOP.TA cap=1.11B$ price=84.0$ avg_value=2.5M$
+  PASS BLSR.TA cap=1.11B$ price=90.62$ avg_value=1.6M$
+  PASS MISH.TA cap=1.05B$ price=111.28$ avg_value=2.2M$
+  PASS MRIN.TA cap=1.04B$ price=14.21$ avg_value=2.1M$
+  PASS AZRM.TA cap=0.96B$ price=4.38$ avg_value=1.3M$
+  PASS ARGO.TA cap=0.94B$ price=40.0$ avg_value=1.9M$
+  PASS TLSY.TA cap=0.94B$ price=102.93$ avg_value=2.7M$
+  PASS RPOL.TA cap=0.88B$ price=11.87$ avg_value=2.3M$
+  PASS SMT.TA cap=0.84B$ price=12.08$ avg_value=1.3M$
+  PASS ELCO.TA cap=0.82B$ price=31.23$ avg_value=1.2M$
+  PASS DANE.TA cap=0.8B$ price=133.56$ avg_value=1.3M$
+  PASS PRSK.TA cap=0.78B$ price=36.66$ avg_value=1.5M$
+  PASS AFRE.TA cap=0.77B$ price=60.51$ avg_value=1.6M$
+  PASS AMRM.TA cap=0.77B$ price=9.71$ avg_value=1.2M$
+  PASS PRTC.TA cap=0.75B$ price=63.49$ avg_value=2.0M$
+  PASS MLTT.TA cap=0.72B$ price=71.14$ avg_value=1.3M$
+  PASS NTML.TA cap=0.68B$ price=34.56$ avg_value=1.2M$
+  PASS SLARL.TA cap=0.65B$ price=2.63$ avg_value=4.3M$
+  PASS PTBL.TA cap=0.62B$ price=84.27$ avg_value=1.2M$
+  PASS HIPR.TA cap=0.55B$ price=10.6$ avg_value=1.7M$
+  PASS TATT.TA cap=0.54B$ price=41.88$ avg_value=1.4M$
 
-=== על הקו הכחול (16/12 14:03 שעון ישראל, נר אחרון: 2026-12-16) ===
+=== על הקו הכחול (16/12 14:09 שעון ישראל, נר אחרון: 2026-12-16) ===
 עולה: —
-אופקי: —
+אופקי: DLEKG.TA 🔴 (low -0.0%, close +0.4%)
 יורד: —
 אופקי (ניסיוני): —
 
@@ -73,3 +125,24 @@ TEVA.TA (עולה): השפל -4.9% מתחת לקו (מעבר ל-3%)
 LUMI.TA (עולה): השפל 1.7% מעל הקו (מעל 1%)
 POLI.TA (עולה): השפל 3.8% מעל הקו (מעל 1%)
 MZTF.TA (עולה): השפל 3.1% מעל הקו (מעל 1%)
+DSCT.TA (עולה): השפל 4.4% מעל הקו (מעל 1%)
+FIBI.TA (יורד): השפל 1.5% מעל הקו (מעל 1%)
+NWMD.TA (עולה): קו קצר (31 ימים < 60)
+ORA.TA (אופקי): קו קצר (40 ימים < 60)
+BIG.TA (עולה): קו קצר (48 ימים < 60)
+NICE.TA (עולה): השפל 2.0% מעל הקו (מעל 1%)
+STRS.TA (אופקי): השפל 5.7% מעל הקו (מעל 1%)
+CAMT.TA (יורד): השפל -4.4% מתחת לקו (מעבר ל-3%)
+ELAL.TA (עולה): השפל 5.2% מעל הקו (מעל 1%)
+FIBIH.TA (אופקי): השפל 2.4% מעל הקו (מעל 1%)
+PAZ.TA (עולה): קו קצר (29 ימים < 60)
+GVYM.TA (אופקי): קו קצר (49 ימים < 60)
+SAE.TA (יורד): השפל 1.3% מעל הקו (מעל 1%)
+ARPT.TA (עולה): קו קצר (48 ימים < 60)
+NYAX.TA (עולה): קו קצר (56 ימים < 60)
+ORL.TA (יורד): השפל 4.0% מעל הקו (מעל 1%)
+ISRA.TA (עולה): סגירה -2.1% מתחת לקו (מעבר ל-2%)
+ENOG.TA (אופקי): השפל 1.1% מעל הקו (מעל 1%)
+DNYA.TA (עולה): קו קצר (50 ימים < 60)
+ARGO.TA (עולה): קו קצר (48 ימים < 60)
+PRTC.TA (אופקי): השפל 1.4% מעל הקו (מעל 1%)
