@@ -19,7 +19,7 @@ TICKERS = [
     "ICL.TA", "NICE.TA", "ESLT.TA", "BEZQ.TA", "AZRG.TA", "ALHE.TA",
     "MLSR.TA", "DLEKG.TA", "ORL.TA", "SAE.TA", "SPEN.TA", "ENLT.TA",
     "NVMI.TA", "TSEM.TA", "CLIS.TA", "HARL.TA", "PHOE.TA", "MGDL.TA",
-    "STRS.TA", "SKBN.TA", "OPCE.TA", "BIG.TA", "AMOT.TA", "SHPG.TA",
+    "STRS.TA", "SKBN.TA", "OPCE.TA", "BIG.TA", "AMOT.TA",
 ]
 PERIOD = "1y"  # כמה היסטוריה להציג בגרף: 6mo / 1y / 2y
 
@@ -94,6 +94,12 @@ def find_support(c):
             # הקו צריך להיות תמיכה אמיתית בין שתי הנקודות – אף שפל לא חוצה אותו
             if any(lows[k] < line(k) * 0.99 for k in range(i, j + 1)):
                 continue
+            # הקו לא נשבר אחרי הנגיעה השנייה: עד 15 הימים האחרונים מותרות
+            # לכל היותר 2 סגירות מתחת לקו (ירידה קצרה וחזרה, כמו LRCX)
+            if j > last - 10:
+                continue
+            if sum(1 for k in range(j, last - 14) if closes[k] < line(k) * 0.99) > 2:
+                continue
             lv = line(last)
             if lv <= 0:
                 continue
@@ -111,7 +117,7 @@ def find_support(c):
                 kind = ("עולה" if total > 0.03 else "יורד" if total < -0.03 else "אופקי")
                 best = {"score": score, "kind": kind, "touches": touches,
                         "low_dist": round(low_d * 100, 2), "close_dist": round(close_d * 100, 2),
-                        "green": c[last]["close"] >= c[last]["open"],
+                        "green": bool(c[last]["close"] >= c[last]["open"]),
                         "line": [{"time": c[i]["time"], "value": round(lows[i], 2)},
                                  {"time": c[last]["time"], "value": round(lv, 2)}]}
     if best:
