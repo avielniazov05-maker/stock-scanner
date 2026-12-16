@@ -1,0 +1,24 @@
+name: tase-full-scan
+on:
+  push:
+    paths: ["tase/full_scan.py", ".github/workflows/tase-full-scan.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: tase-scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -U yfinance
+      - run: python tase/full_scan.py || true
+      - run: |
+          git config user.name "tase-scan"; git config user.email "tase-scan@users.noreply.github.com"
+          git add tase/full_scan.log tase/full_scan.json || true
+          git commit -m "tase full scan $(date -u +%FT%H:%MZ)" || exit 0
+          git pull --rebase origin main || true
+          git push origin HEAD:main
