@@ -131,8 +131,11 @@ def _horizontal_line(c):
     lv = math.floor(min(L) / step) * step
     while lv <= max(L) + step:
         t = [i for i in piv if min(abs(L[i] - lv), abs(B[i] - lv)) / lv <= 0.006]
-        if len(t) >= 4 and (best is None or len(t) > best[0]):
-            best = (len(t), lv, t[0])
+        # רצפה אמיתית: מהנגיעה הראשונה ועד היום כמעט אין גופי נרות מתחת לרמה
+        if len(t) >= 4:
+            under = sum(1 for k in range(t[0], n) if B[k] < lv * 0.99)
+            if under <= 3 and (best is None or len(t) > best[0]):
+                best = (len(t), lv, t[0])
         lv += step
     if not best:
         return []
