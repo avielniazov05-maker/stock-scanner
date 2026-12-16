@@ -1,11 +1,75 @@
-USD/ILS = 3.3869
+USD/ILS = 3.3867
 TASE equities from Yahoo screener: 1538
-Passed filters (cap>2B$, price>10$, avgvol>500K): 0
+Passed filters (cap>2B$, price>10$, avgvol>500K): 6
+  fail CYBR.TA cap=370.9B$ price=451.77$ avgvol=62,662
+  PASS TEVA.TA cap=45.41B$ price=38.92$ avgvol=1,439,862
+  fail ESLT.TA cap=38.12B$ price=813.18$ avgvol=67,044
+  PASS LUMI.TA cap=32.17B$ price=21.91$ avgvol=3,025,362
+  PASS POLI.TA cap=28.36B$ price=21.77$ avgvol=2,698,131
+  PASS MZTF.TA cap=16.34B$ price=62.69$ avgvol=503,885
+  fail TSEM.TA cap=14.52B$ price=127.94$ avgvol=365,065
+  PASS PHOE.TA cap=13.24B$ price=52.44$ avgvol=706,845
+  fail AZRG.TA cap=12.61B$ price=101.31$ avgvol=103,678
+  fail HARL.TA cap=11.26B$ price=54.8$ avgvol=395,395
+  fail DSCT.TA cap=11.09B$ price=9.06$ avgvol=3,406,895
+  fail ENLT.TA cap=10.72B$ price=76.59$ avgvol=426,821
+  fail OPCE.TA cap=10.67B$ price=34.4$ avgvol=399,786
+  fail MMHD.TA cap=9.77B$ price=156.41$ avgvol=91,569
+  fail NVMI.TA cap=9.64B$ price=303.1$ avgvol=78,694
+  fail MGDL.TA cap=6.87B$ price=6.48$ avgvol=2,813,564
+  fail CLIS.TA cap=6.84B$ price=84.63$ avgvol=279,816
+  fail FIBI.TA cap=6.18B$ price=61.59$ avgvol=184,684
+  fail BEZQ.TA cap=6.04B$ price=2.2$ avgvol=6,557,227
+  fail MLSR.TA cap=6.0B$ price=125.7$ avgvol=54,311
+  fail NWMD.TA cap=5.86B$ price=4.99$ avgvol=1,009,315
+  fail ORA.TA cap=5.8B$ price=83.98$ avgvol=96,397
+  fail ICL.TA cap=5.77B$ price=4.47$ avgvol=2,166,763
+  fail NXSN.TA cap=5.63B$ price=60.74$ avgvol=476,555
+  fail BIG.TA cap=5.56B$ price=214.6$ avgvol=41,097
+  fail MGOR.TA cap=5.36B$ price=140.46$ avgvol=80,998
+  fail NICE.TA cap=4.88B$ price=85.04$ avgvol=142,350
+  PASS DORL.TA cap=4.51B$ price=19.97$ avgvol=943,718
+  fail SPEN.TA cap=4.42B$ price=12.32$ avgvol=477,934
+  fail NVPT.TA cap=4.19B$ price=33.22$ avgvol=259,177
+  fail DLEKG.TA cap=4.16B$ price=22.92$ avgvol=248,107
+  fail STRS.TA cap=3.99B$ price=34.02$ avgvol=139,075
+  fail CAMT.TA cap=3.97B$ price=85.07$ avgvol=138,534
+  fail ELAL.TA cap=3.89B$ price=6.56$ avgvol=2,962,491
+  fail TASE.TA cap=3.81B$ price=41.04$ avgvol=484,541
+  fail ENRG.TA cap=3.71B$ price=6.2$ avgvol=988,866
+  fail FTAL.TA cap=3.52B$ price=213.3$ avgvol=19,805
+  fail MTRX.TA cap=3.42B$ price=36.91$ avgvol=168,007
+  fail KEN.TA cap=3.39B$ price=64.99$ avgvol=97,340
+  fail SKBN.TA cap=3.3B$ price=5.66$ avgvol=751,442
+  fail MVNE.TA cap=3.01B$ price=4.15$ avgvol=963,129
+  fail AMOT.TA cap=2.82B$ price=5.71$ avgvol=779,921
+  fail FIBIH.TA cap=2.82B$ price=79.58$ avgvol=40,222
+  fail MTAV.TA cap=2.75B$ price=31.98$ avgvol=159,095
+  fail ELTR.TA cap=2.71B$ price=35.29$ avgvol=99,549
+  fail PAZ.TA cap=2.7B$ price=250.69$ avgvol=20,492
+  fail TDHR.TA cap=2.68B$ price=52.91$ avgvol=91,842
+  fail DIMRI.TA cap=2.65B$ price=114.92$ avgvol=61,292
+  fail ISRO.TA cap=2.44B$ price=40.51$ avgvol=29,332
+  fail BSEN.TA cap=2.44B$ price=254.97$ avgvol=25,302
+  fail GVYM.TA cap=2.43B$ price=11.0$ avgvol=198,552
+  fail MSKE.TA cap=2.34B$ price=3.17$ avgvol=1,172,952
+  fail AFPR.TA cap=2.33B$ price=55.72$ avgvol=21,088
+  fail SAE.TA cap=2.3B$ price=8.63$ avgvol=1,007,683
+  fail VRDS.TA cap=2.17B$ price=14.14$ avgvol=227,132
+  fail PTNR.TA cap=2.0B$ price=10.65$ avgvol=401,928
+  fail FORTY.TA cap=1.96B$ price=128.09$ avgvol=19,140
+  fail ALHE.TA cap=1.92B$ price=8.47$ avgvol=643,492
+  fail ARPT.TA cap=1.91B$ price=18.4$ avgvol=167,988
+  fail NYAX.TA cap=1.89B$ price=49.75$ avgvol=109,811
 
-=== על הקו הכחול (16/12 14:01 שעון ישראל, נר אחרון: -) ===
+=== על הקו הכחול (16/12 14:03 שעון ישראל, נר אחרון: 2026-12-16) ===
 עולה: —
 אופקי: —
 יורד: —
 אופקי (ניסיוני): —
 
 === נפסלו (קרובים לקו) ===
+TEVA.TA (עולה): השפל -4.9% מתחת לקו (מעבר ל-3%)
+LUMI.TA (עולה): השפל 1.7% מעל הקו (מעל 1%)
+POLI.TA (עולה): השפל 3.8% מעל הקו (מעל 1%)
+MZTF.TA (עולה): השפל 3.1% מעל הקו (מעל 1%)
