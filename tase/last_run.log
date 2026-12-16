@@ -1,0 +1,58 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: SHPG.TA"}}}
+$SHPG.TA: No data found, symbol may be delisted
+OK   TEVA.TA
+OK   LUMI.TA
+OK   POLI.TA
+OK   DSCT.TA
+OK   MZTF.TA
+OK   FIBI.TA
+OK   ICL.TA
+OK   NICE.TA
+OK   ESLT.TA
+OK   BEZQ.TA
+OK   AZRG.TA
+OK   ALHE.TA
+OK   MLSR.TA
+OK   DLEKG.TA
+OK   ORL.TA
+OK   SAE.TA
+OK   SPEN.TA
+OK   ENLT.TA
+OK   NVMI.TA
+OK   TSEM.TA
+OK   CLIS.TA
+OK   HARL.TA
+OK   PHOE.TA
+OK   MGDL.TA
+OK   STRS.TA
+OK   SKBN.TA
+OK   OPCE.TA
+OK   BIG.TA
+OK   AMOT.TA
+FAIL SHPG.TA no data
+
+=== מניות על הקו הכחול ===
+עולה: TEVA 🔴, LUMI 🟢, POLI 🟢, MLSR 🟢, DLEKG 🔴, HARL 🔴, MGDL 🔴, STRS 🔴, SKBN 🔴
+אופקי: ICL 🔴, NICE 🔴, ORL 🟢
+יורד: DSCT 🟢, MZTF 🔴, FIBI 🟢, AZRG 🔴, NVMI 🟢
+Traceback (most recent call last):
+  File "/home/runner/work/stock-scanner/stock-scanner/tase/tase_screener.py", line 291, in <module>
+    main()
+  File "/home/runner/work/stock-scanner/stock-scanner/tase/tase_screener.py", line 157, in main
+    f.write(build_html(rows, candles))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/stock-scanner/stock-scanner/tase/tase_screener.py", line 126, in build_html
+    .replace("__ROWS__", json.dumps(rows))
+                         ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable
