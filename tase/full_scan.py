@@ -38,7 +38,8 @@ log("TASE equities from Yahoo screener:", len(universe))
 
 # 3) סינון לפי התנאים, מחושב מנתוני היסטוריה (מחיר באגורות -> שקלים)
 passed, rows = [], []
-for sym, meta in universe.items():
+ordered = sorted(universe.items(), key=lambda kv: -(kv[1].get("marketCap") or 0))[:300]
+for sym, meta in ordered:
     try:
         h = yf.Ticker(sym).history(period="1y", interval="1d", auto_adjust=False)
         h = h.dropna(subset=["Open", "High", "Low", "Close"])
@@ -46,9 +47,11 @@ for sym, meta in universe.items():
         div = 100.0 if meta.get("currency", "ILA") == "ILA" else 1.0
         price_ils = h["Close"].iloc[-1] / div
         avg_vol = float(h["Volume"].iloc[-63:].mean())
-        mcap_ils = meta.get("marketCap") or 0
-        if div == 100.0 and mcap_ils:   # Yahoo מחזיר שווי שוק באותו מטבע של המחיר
-            mcap_ils = mcap_ils / 100.0
+        sh = meta.get("sharesOutstanding")
+        if sh:
+            mcap_ils = sh * price_ils
+        else:
+            mcap_ils = meta.get("marketCap") or 0
         price_usd, mcap_usd = price_ils / fx, mcap_ils / fx
         ok = mcap_usd > 2e9 and price_usd > 10 and avg_vol > 500_000
         rows.append((sym, round(mcap_usd/1e9, 2), round(price_usd, 2), int(avg_vol), ok))
@@ -59,8 +62,8 @@ for sym, meta in universe.items():
     except Exception as e:
         log("FAIL", sym, repr(e))
 log(f"Passed filters (cap>2B$, price>10$, avgvol>500K): {len(passed)}")
-for r in sorted(rows, key=lambda r: -r[1]):
-    if r[4]: log("  PASS", r[0], f"cap={r[1]}B$ price={r[2]}$ vol={r[3]:,}")
+for r in sorted(rows, key=lambda r: -r[1])[:60]:
+    log("  PASS" if r[4] else "  fail", r[0], f"cap={r[1]}B$ price={r[2]}$ avgvol={r[3]:,}")
 
 # 4) הקו הכחול + כללי נגיעה, עם סיבת פסילה לכמעט-מועמדים
 def evaluate(c):
