@@ -53,17 +53,19 @@ for sym, meta in ordered:
         else:
             mcap_ils = meta.get("marketCap") or 0
         price_usd, mcap_usd = price_ils / fx, mcap_ils / fx
-        ok = mcap_usd > 2e9 and price_usd > 10 and avg_vol > 500_000
-        rows.append((sym, round(mcap_usd/1e9, 2), round(price_usd, 2), int(avg_vol), ok))
+        avg_val_usd = float((h["Close"].iloc[-63:] / div * h["Volume"].iloc[-63:]).mean()) / fx
+        # תנאים מותאמים לבורסה הישראלית (אושרו ע"י המשתמש 16/12/2026)
+        ok = mcap_usd > 5e8 and avg_val_usd > 1e6 and price_ils > 1
+        rows.append((sym, round(mcap_usd/1e9, 2), round(price_usd, 2), int(avg_val_usd), ok))
         if ok:
             c = [{"time": i.strftime("%Y-%m-%d"), "open": r.Open/div, "high": r.High/div,
                   "low": r.Low/div, "close": r.Close/div, "volume": int(r.Volume)} for i, r in h.iterrows()]
             passed.append((sym, meta.get("shortName", ""), c))
     except Exception as e:
         log("FAIL", sym, repr(e))
-log(f"Passed filters (cap>2B$, price>10$, avgvol>500K): {len(passed)}")
-for r in sorted(rows, key=lambda r: -r[1])[:60]:
-    log("  PASS" if r[4] else "  fail", r[0], f"cap={r[1]}B$ price={r[2]}$ avgvol={r[3]:,}")
+log(f"Passed filters (cap>500M$, avg daily value>1M$, price>1 ILS): {len(passed)}")
+for r in sorted(rows, key=lambda r: -r[1]):
+    if r[4]: log("  PASS", r[0], f"cap={r[1]}B$ price={r[2]}$ avg_value={r[3]/1e6:.1f}M$")
 
 # 4) הקו הכחול + כללי נגיעה, עם סיבת פסילה לכמעט-מועמדים
 def evaluate(c):
