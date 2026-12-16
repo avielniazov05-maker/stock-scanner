@@ -59,70 +59,122 @@ def fetch(ticker):
     return row, candles
 
 
-# ---------- סריקת תמיכה: "הקו הכחול" לפי ההגדרה של הסריקה היומית ----------
-# קו שמחבר שני שפלים (כל שיפוע), אורכו לפחות 60 ימי מסחר עד היום,
-# והשפל בקו לא נשבר באמצע. נר אחרון: low בין 1% מעל ל-3% מתחת לקו,
-# close מעל הקו (בלי תקרה) או עד 2% מתחת. פסילה: 3+ סגירות מתחת לקו
-# ב-15 הימים האחרונים (אלא אם היום סגר שוב מעל הקו), או טווח יומי ממוצע < 0.6%.
-MIN_LEN, PIV = 60, 5
+# ---------- סריקת תמיכה: קו כחול "בסגנון Finviz" ----------
+# מבוסס על מחקר מדידה של 26 גרפי Finviz (דצמבר 2026):
+#  * הקו עובר דרך תחתית גוף הנר (min(open, close)), פתילים יכולים לחצות אותו
+#  * נקודות העיגון הן שפלים גדולים: גוף הנר הנמוך ביותר ~10 נרות לפני ו-8 אחרי
+#  * הקו מחבר את השפל הגדול האחרון לשפל הגדול המוקדם ביותר שהקו ממנו לא נשבר
+#    (שני חלונות: 100 נרות אחרונים וכל הטווח), וממשיך ימינה
+#  * התאמה מדודה מול Finviz: ~45% קו זהה, ~55% אותה רמה היום. לא זהה ל-Finviz.
+#  * רמה אופקית (ניסיונית, דיוק נמוך יותר): מספר עגול שהשפלים נגעו בו 4+ פעמים
+# כללי הנגיעה – לפי ההגדרה של הסריקה היומית:
+#  low בין 1% מעל ל-3% מתחת לקו; close מעל (בלי תקרה) או עד 2% מתחת;
+#  פסילה: 3+ סגירות מתחת לקו ב-15 ימים (אלא אם היום סגר מעל), טווח יומי ממוצע < 0.6%;
+#  קו באורך 60 ימי מסחר לפחות.
+MIN_LEN = 60
+PIV_L, PIV_R = 10, 8
 
 
-def _pivots(lows):
-    return [i for i in range(PIV, len(lows) - PIV)
-            if lows[i] == min(lows[i - PIV:i + PIV + 1])]
+def _major_pivots(v):
+    n, out = len(v), []
+    for i in range(n):
+        l = 0
+        while i - l - 1 >= 0 and v[i - l - 1] >= v[i]:
+            l += 1
+        r = 0
+        while i + r + 1 < n and v[i + r + 1] >= v[i]:
+            r += 1
+        if l >= min(PIV_L, i) and r >= PIV_R:
+            out.append(i)
+    return out
+
+
+def _sloped_lines(c):
+    n = len(c)
+    B = [min(x["open"], x["close"]) for x in c]
+    P = _major_pivots(B)
+    if len(P) < 2:
+        return []
+    q, lines = P[-1], []
+    for W in (100, None):
+        lo = 0 if W is None else n - W
+        for p in P:
+            if p >= q or p < lo:
+                continue
+            s = (B[q] - B[p]) / (q - p)
+            line = lambda k, p=p, s=s: B[p] + s * (k - p)
+            viol = sum(1 for k in range(p, q + 1) if B[k] < line(k) * 0.995)
+            if viol <= 2:
+                if not any(L["p"] == p for L in lines):
+                    total = (line(n - 1) - B[p]) / B[p]
+                    kind = "עולה" if total > 0.03 else "יורד" if total < -0.03 else "אופקי"
+                    lines.append({"p": p, "q": q, "f": line, "kind": kind})
+                break
+    return lines
+
+
+def _round_step(price):
+    raw = price * 0.02
+    e = 10 ** math.floor(math.log10(raw))
+    for m in (1, 2, 5, 10):
+        if m * e >= raw:
+            return m * e
+
+
+def _horizontal_line(c):
+    n = len(c)
+    L = [x["low"] for x in c]
+    B = [min(x["open"], x["close"]) for x in c]
+    piv = [i for i in range(n) if L[i] == min(L[max(0, i - 3):i + 4])]
+    step = _round_step(sorted(L)[n // 2])
+    best = None
+    lv = math.floor(min(L) / step) * step
+    while lv <= max(L) + step:
+        t = [i for i in piv if min(abs(L[i] - lv), abs(B[i] - lv)) / lv <= 0.006]
+        if len(t) >= 4 and (best is None or len(t) > best[0]):
+            best = (len(t), lv, t[0])
+        lv += step
+    if not best:
+        return []
+    lvl, first = best[1], best[2]
+    return [{"p": first, "q": first, "f": lambda k, v=lvl: v, "kind": "אופקי (ניסיוני)"}]
+
+
+def _check_touch(c, L):
+    n, last = len(c), len(c) - 1
+    if last - L["p"] < MIN_LEN:
+        return None
+    lv = L["f"](last)
+    if lv <= 0:
+        return None
+    low_d = (c[last]["low"] - lv) / lv
+    close_d = (c[last]["close"] - lv) / lv
+    if not (-0.03 <= low_d <= 0.01) or close_d < -0.02:
+        return None
+    below = sum(1 for k in range(last - 14, last + 1) if c[k]["close"] < L["f"](k))
+    if below >= 3 and close_d < 0:
+        return None
+    return {"kind": L["kind"], "touches": 0,
+            "low_dist": round(low_d * 100, 2), "close_dist": round(close_d * 100, 2),
+            "green": bool(c[last]["close"] >= c[last]["open"]),
+            "line": [{"time": c[L["p"]]["time"], "value": round(L["f"](L["p"]), 2)},
+                     {"time": c[last]["time"], "value": round(lv, 2)}]}
 
 
 def find_support(c):
-    n = len(c)
-    if n < MIN_LEN + 5:
+    if len(c) < MIN_LEN + 5:
         return None
-    lows = [x["low"] for x in c]
-    closes = [x["close"] for x in c]
-    last = n - 1
     rng = sum((x["high"] - x["low"]) / x["close"] for x in c[-20:]) / 20
     if rng < 0.006:
         return None
-    piv = _pivots(lows)
-    best = None
-    for a in range(len(piv)):
-        for b in range(a + 1, len(piv)):
-            i, j = piv[a], piv[b]
-            if last - i < MIN_LEN:
-                continue
-            slope = (lows[j] - lows[i]) / (j - i)
-            line = lambda k: lows[i] + slope * (k - i)
-            # הקו צריך להיות תמיכה אמיתית בין שתי הנקודות – אף שפל לא חוצה אותו
-            if any(lows[k] < line(k) * 0.99 for k in range(i, j + 1)):
-                continue
-            # הקו לא נשבר אחרי הנגיעה השנייה: עד 15 הימים האחרונים מותרות
-            # לכל היותר 2 סגירות מתחת לקו (ירידה קצרה וחזרה, כמו LRCX)
-            if j > last - 10:
-                continue
-            if sum(1 for k in range(j, last - 14) if closes[k] < line(k) * 0.99) > 2:
-                continue
-            lv = line(last)
-            if lv <= 0:
-                continue
-            low_d = (c[last]["low"] - lv) / lv
-            close_d = (c[last]["close"] - lv) / lv
-            if not (-0.03 <= low_d <= 0.01) or close_d < -0.02:
-                continue
-            below = sum(1 for k in range(last - 14, last + 1) if closes[k] < line(k))
-            if below >= 3 and close_d < 0:
-                continue
-            touches = sum(1 for k in piv if i <= k and abs(lows[k] - line(k)) / line(k) <= 0.01)
-            score = (touches, -abs(low_d))
-            if best is None or score > best["score"]:
-                total = (line(last) - lows[i]) / lows[i]
-                kind = ("עולה" if total > 0.03 else "יורד" if total < -0.03 else "אופקי")
-                best = {"score": score, "kind": kind, "touches": touches,
-                        "low_dist": round(low_d * 100, 2), "close_dist": round(close_d * 100, 2),
-                        "green": bool(c[last]["close"] >= c[last]["open"]),
-                        "line": [{"time": c[i]["time"], "value": round(lows[i], 2)},
-                                 {"time": c[last]["time"], "value": round(lv, 2)}]}
-    if best:
-        best.pop("score")
-    return best
+    for L in _sloped_lines(c) + _horizontal_line(c):
+        hit = _check_touch(c, L)
+        if hit:
+            B = [min(x["open"], x["close"]) for x in c]
+            hit["touches"] = sum(1 for k in range(L["p"], len(c))
+                                 if abs(B[k] - L["f"](k)) / L["f"](k) <= 0.003)
+            return hit
+    return None
 
 
 def build_html(rows, candles):
@@ -153,7 +205,7 @@ def main():
             hits.append((r["ticker"], sup))
 
     print("\n=== מניות על הקו הכחול ===")
-    for kind in ["עולה", "אופקי", "יורד"]:
+    for kind in ["עולה", "אופקי", "יורד", "אופקי (ניסיוני)"]:
         names = [f'{t} {"🟢" if s["green"] else "🔴"}' for t, s in hits if s["kind"] == kind]
         print(f"{kind}: {', '.join(names) if names else '—'}")
 
@@ -166,7 +218,7 @@ def main():
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if tok and chat:
         lines = ["🇮🇱 ת\"א – על הקו הכחול"]
-        for kind in ["עולה", "אופקי", "יורד"]:
+        for kind in ["עולה", "אופקי", "יורד", "אופקי (ניסיוני)"]:
             names = [f'{t} {"🟢" if s["green"] else "🔴"}' for t, s in hits if s["kind"] == kind]
             lines.append(f"{kind}: {', '.join(names) if names else '—'}")
         lines.append("https://avielniazov05-maker.github.io/stock-scanner/tase/")
