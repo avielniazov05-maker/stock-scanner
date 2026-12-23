@@ -87,9 +87,9 @@ OK   BIG.TA
 OK   AMOT.TA
 
 === מניות על הקו הכחול ===
-עולה: LUMI 🟢, DLEKG 🟢, ORL 🟢
+עולה: ORL 🔴
 אופקי: —
-יורד: SAE 🔴
+יורד: SAE 🔴, NVMI 🔴
 אופקי (ניסיוני): —
 
 נכתב docs/tase/index.html עם 29 מניות
