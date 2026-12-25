@@ -368,14 +368,14 @@ https://finviz.com/screener.ashx?v=210&t=TEAM,TECK,TGT,TXNM,ULTA,VNOM,VRTX,WAY,W
  "FND": [
   {
    "group": "horizontal",
-   "line": 43.75,
+   "line": 43.58,
    "low": 43.25,
    "close": 43.54,
    "days": 154
   },
   {
    "group": "channel_lower",
-   "line": 43.75,
+   "line": 43.58,
    "low": 43.25,
    "close": 43.54,
    "days": 154
