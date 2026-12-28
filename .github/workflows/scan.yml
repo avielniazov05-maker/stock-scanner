@@ -5,6 +5,7 @@ on:
     # הסקריפט בודק שעה בניו-יורק ושיש נר להיום, ומדלג אם לא (חג / שעה לא נכונה).
     - cron: "40 13,14 * * 1-5"   # פתיחה: ~09:40 ET
     - cron: "10 20,21 * * 1-5"   # סגירה: ~16:10 ET
+    - cron: "25 22 * * 1-5"      # גיבוי לסגירה, אם GitHub דילג
   workflow_dispatch:
     inputs:
       mode: { description: "auto|open|close", default: "auto" }
@@ -23,10 +24,13 @@ jobs:
       - name: בדיקת חלון זמן (מדלג על ריצות מחוץ לפתיחה/סגירה)
         id: gate
         run: |
-          H=$(TZ=America/New_York date +%H%M)
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "$H" -ge 0930 ] && [ "$H" -lt 1100 ] || [ "$H" -ge 1605 ] && [ "$H" -lt 1900 ]; then echo run=1 >> $GITHUB_OUTPUT; else echo "מחוץ לחלון ($H ET)"; fi
-          else echo run=1 >> $GITHUB_OUTPUT; fi
+          # GitHub מאחר לפעמים בכמה שעות, ולכן החלונות רחבים: כל יום המסחר, ואחרי הסגירה עד חצות
+          H=$(TZ=America/New_York date +%H%M); TODAY=$(TZ=America/New_York date +%F)
+          DONE=$(python -c "import json; m=json.load(open('docs/data/results.json'))['meta']; print(m['as_of'], m['mode'])" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo run=1 >> $GITHUB_OUTPUT
+          elif [ "$DONE" = "$TODAY close" ]; then echo "סריקת הסגירה של היום כבר בוצעה"
+          elif { [ "$H" -ge 0935 ] && [ "$H" -lt 1555 ]; } || [ "$H" -ge 1605 ]; then echo run=1 >> $GITHUB_OUTPUT
+          else echo "מחוץ לחלון ($H ET)"; fi
       - if: steps.gate.outputs.run == '1'
         run: python -m scanner.run_scan --mode ${{ inputs.mode || 'auto' }} ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
         env:
