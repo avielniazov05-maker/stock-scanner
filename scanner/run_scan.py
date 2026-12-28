@@ -39,6 +39,9 @@ def main(cfg_path="config/settings.yaml", out="docs/data/results.json", db_path=
     results, rows = {}, {k: [] for k in LABELS}
     hist = {u["ticker"]: prov.history(u["ticker"], p["history_days"]) for u in kept}
     asof = market_date([b.dates[-1] for b in hist.values()])
+    print("נר אחרון:", Counter(b.dates[-1] for b in hist.values()).most_common(4),
+          "| אורך היסטוריה:", Counter(len(b) for b in hist.values()).most_common(4),
+          "| ערכים חסרים בנר האחרון:", sum(any(x[-1] != x[-1] for x in (b.o, b.h, b.l, b.c, b.v)) for b in hist.values()))
     if not force and not prov.is_sample and asof != ny.date().isoformat():
         print(f"אין נר להיום ({ny.date()}), אחרון: {asof} - השוק סגור/חג. מדלג (--force לעקוף)."); return None
     late = [t for t, b in hist.items() if b.dates[-1] != asof]
