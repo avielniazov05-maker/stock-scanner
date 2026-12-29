@@ -1,1087 +1,1319 @@
-segment cap_mid,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=243 got=243
-segment cap_mid,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=507 got=507
-segment cap_large,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=103 got=103
+segment cap_mid,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=249 got=249
+segment cap_mid,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=504 got=504
+segment cap_large,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=100 got=100
 segment cap_large,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=647 got=647
 segment cap_mega,sh_avgvol_500to1000,sh_price_o10,ind_stocksonly: total=0 got=0
-segment cap_mega,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=72 got=72
-1572 tickers
+segment cap_mega,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=71 got=71
+1571 tickers
 [no telegram creds]
 סריקת תמיכות (קו כחול של Finviz)
-נסרקו 1572 מתוך 1572
+נסרקו 1571 מתוך 1571
 
-בתעלה/קו עולה (51):
-ABCL, ABNB, ADSK, AMGN, AMPL, BJ, BUD, CCL, CDNS, CHYM, COO, CTSH, CZR, DD, DINO, DLTR, DOCU, EL, ESTC, FLYW, HLI, HTFL, IFF, INTU, J, JNJ, KSS, LAUR, LLY, LTH, MFP, MMS, MRK, MRNA, PEGA, PK, QGEN, RL, SEZL, SHO, SWK, TARS, TEAM, TGT, TXNM, ULTA, VRTX, VVV, WAY, WHD, YOU
+בתעלה/קו עולה (62):
+ABCL, ABNB, ADSK, AEO, AMGN, AMPL, APLE, BEKE, BJ, BUD, CCI, CCL, CDNS, CHYM, CTSH, CZR, DOCU, EL, ESTC, FDXF, HLI, HLT, HSIC, HTFL, IFF, IMAX, INTU, J, JNJ, LAUR, LLY, LTH, MAC, MAT, MMS, MMSI, MRK, NCLH, NEOG, NIQ, OGE, QGEN, RMD, RNG, SHO, SMA, SNPS, SWK, TARS, TGT, TGTX, TXNM, UL, ULTA, UTHR, VIK, VRTX, VTRS, VVV, WAY, WHD, ZBH
 
-אופקית (5):
-DHI, EC, FND, HTO, W
+אופקית (8):
+BETA, BLLN, FND, GAP, HTO, KRG, SRE, W
 
 קו יורד (לבדוק בעין) (18):
-ABCB, ACIW, ADM, BFAM, CBSH, COGT, EDU, GWRE, HRL, KBH, PIPR, ROAD, SF, SGI, TECK, TT, Z, ZG
+ABCB, ACIW, ADM, CBSH, CNM, COGT, DHI, EDU, GWRE, HRL, KBH, PIPR, ROAD, SF, SGI, TT, Z, ZG
 
 גרפים:
-https://finviz.com/screener.ashx?v=210&t=ABCB,ABCL,ABNB,ACIW,ADM,ADSK,AMGN,AMPL,BFAM,BJ,BUD,CBSH,CCL,CDNS,CHYM,COGT,COO,CTSH,CZR,DD
-https://finviz.com/screener.ashx?v=210&t=DHI,DINO,DLTR,DOCU,EC,EDU,EL,ESTC,FLYW,FND,GWRE,HLI,HRL,HTFL,HTO,IFF,INTU,J,JNJ,KBH
-https://finviz.com/screener.ashx?v=210&t=KSS,LAUR,LLY,LTH,MFP,MMS,MRK,MRNA,PEGA,PIPR,PK,QGEN,RL,ROAD,SEZL,SF,SGI,SHO,SWK,TARS
-https://finviz.com/screener.ashx?v=210&t=TEAM,TECK,TGT,TT,TXNM,ULTA,VRTX,VVV,W,WAY,WHD,YOU,Z,ZG
+https://finviz.com/screener.ashx?v=210&t=ABCB,ABCL,ABNB,ACIW,ADM,ADSK,AEO,AMGN,AMPL,APLE,BEKE,BETA,BJ,BLLN,BUD,CBSH,CCI,CCL,CDNS,CHYM
+https://finviz.com/screener.ashx?v=210&t=CNM,COGT,CTSH,CZR,DHI,DOCU,EDU,EL,ESTC,FDXF,FND,GAP,GWRE,HLI,HLT,HRL,HSIC,HTFL,HTO,IFF
+https://finviz.com/screener.ashx?v=210&t=IMAX,INTU,J,JNJ,KBH,KRG,LAUR,LLY,LTH,MAC,MAT,MMS,MMSI,MRK,NCLH,NEOG,NIQ,OGE,PIPR,QGEN
+https://finviz.com/screener.ashx?v=210&t=RMD,RNG,ROAD,SF,SGI,SHO,SMA,SNPS,SRE,SWK,TARS,TGT,TGTX,TT,TXNM,UL,ULTA,UTHR,VIK,VRTX
+https://finviz.com/screener.ashx?v=210&t=VTRS,VVV,W,WAY,WHD,Z,ZBH,ZG
 
 אלה מועמדות לפי הקו. הבדיקה בעין עדיין שלך.
 {
  "ABCB": [
   {
    "group": "descending",
-   "line": 70.15,
-   "low": 69.1,
-   "close": 69.58,
-   "days": 120
+   "line": 70.05,
+   "low": 69,
+   "close": 69.21,
+   "days": 121
   }
  ],
  "ABCL": [
   {
    "group": "ascending",
-   "line": 11.09,
-   "low": 10.84,
-   "close": 11.14,
-   "days": 106
+   "line": 11.05,
+   "low": 10.94,
+   "close": 10.97,
+   "days": 107
   },
   {
    "group": "channel_lower",
-   "line": 11.09,
-   "low": 10.84,
-   "close": 11.14,
-   "days": 106
+   "line": 11.05,
+   "low": 10.94,
+   "close": 10.97,
+   "days": 107
   }
  ],
  "ABNB": [
   {
    "group": "ascending",
-   "line": 182.17,
-   "low": 180.33,
-   "close": 182.44,
-   "days": 65
+   "line": 181.92,
+   "low": 180.88,
+   "close": 182.12,
+   "days": 67
+  },
+  {
+   "group": "channel_lower",
+   "line": 181.92,
+   "low": 180.88,
+   "close": 182.12,
+   "days": 67
   }
  ],
  "ACIW": [
   {
    "group": "descending",
-   "line": 44.48,
-   "low": 43.66,
-   "close": 43.68,
-   "days": 88
+   "line": 44.38,
+   "low": 43.39,
+   "close": 44.08,
+   "days": 89
   }
  ],
  "ADM": [
   {
    "group": "descending",
    "line": 62.99,
-   "low": 61.73,
-   "close": 62.74,
-   "days": 151
+   "low": 62.17,
+   "close": 62.57,
+   "days": 152
   }
  ],
  "ADSK": [
   {
    "group": "ascending",
-   "line": 216.78,
-   "low": 215.5,
-   "close": 216.89,
-   "days": 131
+   "line": 217.44,
+   "low": 215.18,
+   "close": 220.18,
+   "days": 132
   },
   {
    "group": "channel_lower",
-   "line": 216.78,
-   "low": 215.5,
-   "close": 216.89,
-   "days": 131
+   "line": 217.44,
+   "low": 215.18,
+   "close": 220.18,
+   "days": 132
+  }
+ ],
+ "AEO": [
+  {
+   "group": "ascending",
+   "line": 18.98,
+   "low": 19.16,
+   "close": 19.48,
+   "days": 76
+  },
+  {
+   "group": "channel_lower",
+   "line": 18.98,
+   "low": 19.16,
+   "close": 19.48,
+   "days": 76
   }
  ],
  "AMGN": [
   {
    "group": "ascending",
-   "line": 470.48,
-   "low": 474.61,
-   "close": 474.83,
-   "days": 72
+   "line": 471.68,
+   "low": 473.57,
+   "close": 476.59,
+   "days": 73
   },
   {
    "group": "channel_lower",
-   "line": 470.48,
-   "low": 474.61,
-   "close": 474.83,
-   "days": 72
+   "line": 471.68,
+   "low": 473.57,
+   "close": 476.59,
+   "days": 73
   },
   {
    "group": "channel_lower",
-   "line": 470.48,
-   "low": 474.61,
-   "close": 474.83,
-   "days": 72
+   "line": 471.68,
+   "low": 473.57,
+   "close": 476.59,
+   "days": 73
   }
  ],
  "AMPL": [
   {
    "group": "ascending",
-   "line": 18.79,
-   "low": 18.67,
-   "close": 18.91,
-   "days": 131
+   "line": 18.91,
+   "low": 18.88,
+   "close": 19.23,
+   "days": 132
   },
   {
    "group": "channel_lower",
-   "line": 18.79,
-   "low": 18.67,
-   "close": 18.91,
-   "days": 131
+   "line": 18.91,
+   "low": 18.88,
+   "close": 19.23,
+   "days": 132
   }
  ],
- "BFAM": [
+ "APLE": [
   {
-   "group": "descending",
-   "line": 47.91,
-   "low": 46.911,
-   "close": 47.75,
-   "days": 139
+   "group": "ascending",
+   "line": 18.69,
+   "low": 18.665,
+   "close": 18.95,
+   "days": 77
+  },
+  {
+   "group": "channel_lower",
+   "line": 18.69,
+   "low": 18.665,
+   "close": 18.95,
+   "days": 77
+  }
+ ],
+ "BEKE": [
+  {
+   "group": "ascending",
+   "line": 18.45,
+   "low": 18.525,
+   "close": 18.54,
+   "days": 128
+  }
+ ],
+ "BETA": [
+  {
+   "group": "horizontal",
+   "line": 15.0,
+   "low": 14.905,
+   "close": 15.09,
+   "days": 168
   }
  ],
  "BJ": [
   {
    "group": "ascending",
    "line": 93.93,
-   "low": 94.21,
-   "close": 94.23,
-   "days": 148
+   "low": 93,
+   "close": 93.37,
+   "days": 149
+  }
+ ],
+ "BLLN": [
+  {
+   "group": "horizontal",
+   "line": 90.0,
+   "low": 90.8,
+   "close": 91.28,
+   "days": 145
+  },
+  {
+   "group": "channel_lower",
+   "line": 90.0,
+   "low": 90.8,
+   "close": 91.28,
+   "days": 145
   }
  ],
  "BUD": [
   {
    "group": "ascending",
-   "line": 75.49,
-   "low": 74.84,
-   "close": 74.97,
-   "days": 194
+   "line": 75.57,
+   "low": 73.78,
+   "close": 74.18,
+   "days": 195
   }
  ],
  "CBSH": [
   {
    "group": "descending",
-   "line": 45.23,
-   "low": 44.975,
-   "close": 45.24,
-   "days": 96
+   "line": 45.12,
+   "low": 44.765,
+   "close": 45.01,
+   "days": 97
+  }
+ ],
+ "CCI": [
+  {
+   "group": "ascending",
+   "line": 90.96,
+   "low": 90.85,
+   "close": 90.98,
+   "days": 60
+  },
+  {
+   "group": "channel_lower",
+   "line": 90.96,
+   "low": 90.85,
+   "close": 90.98,
+   "days": 60
   }
  ],
  "CCL": [
   {
    "group": "ascending",
-   "line": 29.52,
-   "low": 29.33,
-   "close": 29.92,
-   "days": 64
+   "line": 29.64,
+   "low": 29.522,
+   "close": 29.85,
+   "days": 65
   },
   {
    "group": "channel_lower",
-   "line": 29.52,
-   "low": 29.33,
-   "close": 29.92,
-   "days": 64
+   "line": 29.64,
+   "low": 29.522,
+   "close": 29.85,
+   "days": 65
   }
  ],
  "CDNS": [
   {
    "group": "ascending",
    "line": 280.19,
-   "low": 275.505,
-   "close": 278.42,
-   "days": 180
+   "low": 274.84,
+   "close": 279.02,
+   "days": 181
   },
   {
    "group": "channel_lower",
    "line": 280.19,
-   "low": 275.505,
-   "close": 278.42,
-   "days": 180
+   "low": 274.84,
+   "close": 279.02,
+   "days": 181
   }
  ],
  "CHYM": [
   {
    "group": "ascending",
-   "line": 33.13,
-   "low": 33.45,
-   "close": 33.66,
-   "days": 137
+   "line": 32.71,
+   "low": 31.89,
+   "close": 32.25,
+   "days": 138
   },
   {
    "group": "channel_lower",
-   "line": 33.13,
-   "low": 33.45,
-   "close": 33.66,
-   "days": 137
+   "line": 32.71,
+   "low": 31.89,
+   "close": 32.25,
+   "days": 138
+  }
+ ],
+ "CNM": [
+  {
+   "group": "descending",
+   "line": 37.38,
+   "low": 37.51,
+   "close": 37.69,
+   "days": 154
+  },
+  {
+   "group": "channel_lower",
+   "line": 37.38,
+   "low": 37.51,
+   "close": 37.69,
+   "days": 154
   }
  ],
  "COGT": [
   {
    "group": "descending",
-   "line": 26.03,
-   "low": 26.19,
-   "close": 26.29,
-   "days": 153
+   "line": 25.97,
+   "low": 25.735,
+   "close": 25.82,
+   "days": 154
   },
   {
    "group": "channel_lower",
-   "line": 26.03,
-   "low": 26.19,
-   "close": 26.29,
-   "days": 153
-  }
- ],
- "COO": [
-  {
-   "group": "ascending",
-   "line": 59.4,
-   "low": 58.44,
-   "close": 58.55,
-   "days": 75
+   "line": 25.97,
+   "low": 25.735,
+   "close": 25.82,
+   "days": 154
   }
  ],
  "CTSH": [
   {
    "group": "ascending",
-   "line": 60.29,
-   "low": 60.192,
-   "close": 61.06,
-   "days": 125
+   "line": 60.56,
+   "low": 60.92,
+   "close": 61.41,
+   "days": 126
   },
   {
    "group": "channel_lower",
-   "line": 60.29,
-   "low": 60.192,
-   "close": 61.06,
-   "days": 125
+   "line": 60.56,
+   "low": 60.92,
+   "close": 61.41,
+   "days": 126
   }
  ],
  "CZR": [
   {
    "group": "ascending",
-   "line": 29.67,
-   "low": 29.63,
-   "close": 29.82,
-   "days": 158
-  }
- ],
- "DD": [
-  {
-   "group": "ascending",
-   "line": 149.95,
-   "low": 151.23,
-   "close": 153.48,
-   "days": 73
-  },
-  {
-   "group": "channel_lower",
-   "line": 149.95,
-   "low": 151.23,
-   "close": 153.48,
-   "days": 73
+   "line": 29.69,
+   "low": 29.75,
+   "close": 29.87,
+   "days": 159
   }
  ],
  "DHI": [
   {
-   "group": "horizontal",
-   "line": 132.5,
-   "low": 130.64,
-   "close": 131.21,
-   "days": 153
+   "group": "descending",
+   "line": 130.86,
+   "low": 129.53,
+   "close": 130.48,
+   "days": 154
   },
   {
    "group": "channel_lower",
-   "line": 132.5,
-   "low": 130.64,
-   "close": 131.21,
-   "days": 153
-  }
- ],
- "DINO": [
-  {
-   "group": "ascending",
-   "line": 87.96,
-   "low": 88.16,
-   "close": 88.66,
-   "days": 180
-  }
- ],
- "DLTR": [
-  {
-   "group": "ascending",
-   "line": 149.32,
-   "low": 147.87,
-   "close": 153.58,
-   "days": 69
-  },
-  {
-   "group": "channel_lower",
-   "line": 149.32,
-   "low": 147.87,
-   "close": 153.58,
-   "days": 69
-  },
-  {
-   "group": "channel_lower",
-   "line": 149.32,
-   "low": 147.87,
-   "close": 153.58,
-   "days": 69
+   "line": 130.86,
+   "low": 129.53,
+   "close": 130.48,
+   "days": 154
   }
  ],
  "DOCU": [
   {
    "group": "ascending",
-   "line": 81.7,
+   "line": 81.9,
    "low": 79.7,
-   "close": 80.26,
-   "days": 132
-  }
- ],
- "EC": [
-  {
-   "group": "horizontal",
-   "line": 12.52,
-   "low": 12.32,
-   "close": 12.55,
-   "days": 160
+   "close": 80.95,
+   "days": 133
   }
  ],
  "EDU": [
   {
    "group": "descending",
-   "line": 45.33,
-   "low": 44.42,
-   "close": 44.81,
-   "days": 94
+   "line": 45.27,
+   "low": 44.61,
+   "close": 44.91,
+   "days": 95
   }
  ],
  "EL": [
   {
    "group": "ascending",
-   "line": 101.21,
-   "low": 101.755,
-   "close": 102.3,
-   "days": 189
+   "line": 101.41,
+   "low": 101.01,
+   "close": 102.36,
+   "days": 190
   },
   {
    "group": "channel_lower",
-   "line": 101.21,
-   "low": 101.755,
-   "close": 102.3,
-   "days": 189
+   "line": 101.41,
+   "low": 101.01,
+   "close": 102.36,
+   "days": 190
   }
  ],
  "ESTC": [
   {
    "group": "ascending",
-   "line": 79.0,
-   "low": 77,
-   "close": 78.79,
-   "days": 180
+   "line": 79.24,
+   "low": 77.61,
+   "close": 79.08,
+   "days": 181
   }
  ],
- "FLYW": [
+ "FDXF": [
   {
    "group": "ascending",
-   "line": 22.47,
-   "low": 22.05,
-   "close": 22.44,
-   "days": 185
+   "line": 121.9,
+   "low": 122.52,
+   "close": 122.96,
+   "days": 111
   },
   {
    "group": "channel_lower",
-   "line": 22.47,
-   "low": 22.05,
-   "close": 22.44,
-   "days": 185
+   "line": 121.9,
+   "low": 122.52,
+   "close": 122.96,
+   "days": 111
   }
  ],
  "FND": [
   {
    "group": "horizontal",
-   "line": 43.75,
-   "low": 43.06,
-   "close": 44.25,
-   "days": 155
+   "line": 43.83,
+   "low": 43.09,
+   "close": 43.81,
+   "days": 156
   },
   {
    "group": "channel_lower",
-   "line": 43.75,
-   "low": 43.06,
-   "close": 44.25,
-   "days": 155
+   "line": 43.83,
+   "low": 43.09,
+   "close": 43.81,
+   "days": 156
+  }
+ ],
+ "GAP": [
+  {
+   "group": "horizontal",
+   "line": 18.5,
+   "low": 18.61,
+   "close": 18.88,
+   "days": 121
+  },
+  {
+   "group": "channel_lower",
+   "line": 18.5,
+   "low": 18.61,
+   "close": 18.88,
+   "days": 121
   }
  ],
  "GWRE": [
   {
    "group": "descending",
-   "line": 130.12,
-   "low": 130.395,
-   "close": 131.53,
-   "days": 74
+   "line": 129.73,
+   "low": 129.37,
+   "close": 129.66,
+   "days": 75
   },
   {
    "group": "channel_lower",
-   "line": 130.12,
-   "low": 130.395,
-   "close": 131.53,
-   "days": 74
+   "line": 129.73,
+   "low": 129.37,
+   "close": 129.66,
+   "days": 75
   }
  ],
  "HLI": [
   {
    "group": "ascending",
    "line": 129.31,
-   "low": 127.19,
-   "close": 128.69,
-   "days": 104
+   "low": 125.745,
+   "close": 127,
+   "days": 105
+  }
+ ],
+ "HLT": [
+  {
+   "group": "ascending",
+   "line": 353.99,
+   "low": 355.6,
+   "close": 358.21,
+   "days": 77
+  },
+  {
+   "group": "channel_lower",
+   "line": 353.99,
+   "low": 355.6,
+   "close": 358.21,
+   "days": 77
   }
  ],
  "HRL": [
   {
    "group": "descending",
-   "line": 18.94,
-   "low": 18.714,
-   "close": 18.93,
-   "days": 154
+   "line": 18.91,
+   "low": 18.67,
+   "close": 18.81,
+   "days": 155
   },
   {
    "group": "channel_lower",
-   "line": 18.94,
-   "low": 18.714,
-   "close": 18.93,
-   "days": 154
+   "line": 18.91,
+   "low": 18.67,
+   "close": 18.81,
+   "days": 155
+  }
+ ],
+ "HSIC": [
+  {
+   "group": "ascending",
+   "line": 84.21,
+   "low": 85,
+   "close": 85.23,
+   "days": 160
+  },
+  {
+   "group": "channel_lower",
+   "line": 84.21,
+   "low": 85,
+   "close": 85.23,
+   "days": 160
+  },
+  {
+   "group": "channel_lower",
+   "line": 84.21,
+   "low": 85,
+   "close": 85.23,
+   "days": 160
   }
  ],
  "HTFL": [
   {
    "group": "ascending",
-   "line": 43.66,
-   "low": 43.15,
-   "close": 43.45,
-   "days": 108
+   "line": 43.81,
+   "low": 43.28,
+   "close": 43.81,
+   "days": 109
   },
   {
    "group": "channel_lower",
-   "line": 43.66,
-   "low": 43.15,
-   "close": 43.45,
-   "days": 108
+   "line": 43.81,
+   "low": 43.28,
+   "close": 43.81,
+   "days": 109
   }
  ],
  "HTO": [
   {
    "group": "horizontal",
    "line": 56.0,
-   "low": 55.08,
-   "close": 55.14,
-   "days": 155
+   "low": 54.58,
+   "close": 55.19,
+   "days": 156
   },
   {
    "group": "channel_lower",
    "line": 56.0,
-   "low": 55.08,
-   "close": 55.14,
-   "days": 155
+   "low": 54.58,
+   "close": 55.19,
+   "days": 156
   }
  ],
  "IFF": [
   {
    "group": "ascending",
-   "line": 79.07,
-   "low": 78.32,
-   "close": 78.64,
-   "days": 152
+   "line": 79.18,
+   "low": 78.12,
+   "close": 79.31,
+   "days": 153
+  }
+ ],
+ "IMAX": [
+  {
+   "group": "ascending",
+   "line": 47.91,
+   "low": 48.33,
+   "close": 48.45,
+   "days": 122
+  },
+  {
+   "group": "channel_lower",
+   "line": 47.91,
+   "low": 48.33,
+   "close": 48.45,
+   "days": 122
   }
  ],
  "INTU": [
   {
    "group": "ascending",
    "line": 280.64,
-   "low": 279.19,
-   "close": 279.92,
-   "days": 128
+   "low": 274.54,
+   "close": 277.85,
+   "days": 129
   },
   {
    "group": "channel_lower",
    "line": 280.64,
-   "low": 279.19,
-   "close": 279.92,
-   "days": 128
+   "low": 274.54,
+   "close": 277.85,
+   "days": 129
   }
  ],
  "J": [
   {
    "group": "ascending",
-   "line": 147.85,
-   "low": 146.04,
-   "close": 146.8,
-   "days": 130
+   "line": 148.08,
+   "low": 144.76,
+   "close": 145.29,
+   "days": 131
   },
   {
    "group": "channel_lower",
-   "line": 147.85,
-   "low": 146.04,
-   "close": 146.8,
-   "days": 130
+   "line": 148.08,
+   "low": 144.76,
+   "close": 145.29,
+   "days": 131
   },
   {
    "group": "channel_lower",
-   "line": 147.85,
-   "low": 146.04,
-   "close": 146.8,
-   "days": 130
+   "line": 148.08,
+   "low": 144.76,
+   "close": 145.29,
+   "days": 131
   }
  ],
  "JNJ": [
   {
    "group": "ascending",
-   "line": 260.83,
-   "low": 257.71,
-   "close": 259.13,
-   "days": 159
+   "line": 261.09,
+   "low": 257.77,
+   "close": 259.8,
+   "days": 160
   },
   {
    "group": "channel_lower",
-   "line": 260.83,
-   "low": 257.71,
-   "close": 259.13,
-   "days": 159
+   "line": 261.09,
+   "low": 257.77,
+   "close": 259.8,
+   "days": 160
   }
  ],
  "KBH": [
   {
    "group": "descending",
    "line": 39.64,
-   "low": 39.375,
-   "close": 40.16,
-   "days": 153
+   "low": 39.5,
+   "close": 39.93,
+   "days": 154
   },
   {
    "group": "channel_lower",
    "line": 39.64,
-   "low": 39.375,
-   "close": 40.16,
-   "days": 153
+   "low": 39.5,
+   "close": 39.93,
+   "days": 154
   }
  ],
- "KSS": [
+ "KRG": [
   {
-   "group": "ascending",
-   "line": 21.93,
-   "low": 22,
-   "close": 22.62,
-   "days": 155
+   "group": "horizontal",
+   "line": 24.0,
+   "low": 24.22,
+   "close": 24.47,
+   "days": 190
   },
   {
    "group": "channel_lower",
-   "line": 21.93,
-   "low": 22,
-   "close": 22.62,
-   "days": 155
+   "line": 24.0,
+   "low": 24.22,
+   "close": 24.47,
+   "days": 190
   }
  ],
  "LAUR": [
   {
    "group": "ascending",
    "line": 32.47,
-   "low": 32.58,
-   "close": 32.71,
-   "days": 166
+   "low": 32.42,
+   "close": 32.64,
+   "days": 167
   }
  ],
  "LLY": [
   {
    "group": "ascending",
-   "line": 1333.75,
-   "low": 1340.074,
-   "close": 1346.24,
-   "days": 167
+   "line": 1336.09,
+   "low": 1338.61,
+   "close": 1350.39,
+   "days": 168
   },
   {
    "group": "channel_lower",
-   "line": 1333.75,
-   "low": 1340.074,
-   "close": 1346.24,
-   "days": 167
+   "line": 1336.09,
+   "low": 1338.61,
+   "close": 1350.39,
+   "days": 168
   }
  ],
  "LTH": [
   {
    "group": "ascending",
-   "line": 43.72,
-   "low": 43.64,
-   "close": 44.02,
-   "days": 145
+   "line": 43.81,
+   "low": 43.58,
+   "close": 43.93,
+   "days": 146
   },
   {
    "group": "channel_lower",
-   "line": 43.72,
-   "low": 43.64,
-   "close": 44.02,
-   "days": 145
+   "line": 43.81,
+   "low": 43.58,
+   "close": 43.93,
+   "days": 146
   }
  ],
- "MFP": [
+ "MAC": [
   {
    "group": "ascending",
-   "line": 51.55,
-   "low": 50.43,
-   "close": 52.75,
-   "days": 124
+   "line": 22.64,
+   "low": 22.8,
+   "close": 23,
+   "days": 170
   },
   {
    "group": "channel_lower",
-   "line": 51.55,
-   "low": 50.43,
-   "close": 52.75,
-   "days": 124
+   "line": 22.64,
+   "low": 22.8,
+   "close": 23,
+   "days": 170
+  }
+ ],
+ "MAT": [
+  {
+   "group": "ascending",
+   "line": 14.13,
+   "low": 13.88,
+   "close": 13.93,
+   "days": 60
   },
   {
    "group": "channel_lower",
-   "line": 51.55,
-   "low": 50.43,
-   "close": 52.75,
-   "days": 124
+   "line": 14.13,
+   "low": 13.88,
+   "close": 13.93,
+   "days": 60
   }
  ],
  "MMS": [
   {
    "group": "ascending",
-   "line": 61.67,
-   "low": 60.15,
-   "close": 60.59,
-   "days": 61
+   "line": 61.84,
+   "low": 60.03,
+   "close": 60.75,
+   "days": 62
   },
   {
    "group": "channel_lower",
-   "line": 61.67,
-   "low": 60.15,
-   "close": 60.59,
-   "days": 61
+   "line": 61.84,
+   "low": 60.03,
+   "close": 60.75,
+   "days": 62
+  }
+ ],
+ "MMSI": [
+  {
+   "group": "ascending",
+   "line": 84.45,
+   "low": 85.03,
+   "close": 85.12,
+   "days": 160
   }
  ],
  "MRK": [
   {
    "group": "ascending",
-   "line": 137.1,
-   "low": 137.1,
-   "close": 138.22,
-   "days": 167
+   "line": 137.28,
+   "low": 137.5,
+   "close": 138.08,
+   "days": 168
   },
   {
    "group": "channel_lower",
-   "line": 137.1,
-   "low": 137.1,
-   "close": 138.22,
-   "days": 167
+   "line": 137.28,
+   "low": 137.5,
+   "close": 138.08,
+   "days": 168
   }
  ],
- "MRNA": [
+ "NCLH": [
   {
    "group": "ascending",
-   "line": 227.86,
-   "low": 228.25,
-   "close": 234.82,
-   "days": 82
-  },
-  {
-   "group": "channel_lower",
-   "line": 227.86,
-   "low": 228.25,
-   "close": 234.82,
-   "days": 82
+   "line": 17.19,
+   "low": 17.335,
+   "close": 17.61,
+   "days": 65
   }
  ],
- "PEGA": [
+ "NEOG": [
   {
    "group": "ascending",
-   "line": 27.58,
-   "low": 27.76,
-   "close": 28.51,
-   "days": 110
+   "line": 10.48,
+   "low": 10.345,
+   "close": 10.42,
+   "days": 156
+  }
+ ],
+ "NIQ": [
+  {
+   "group": "ascending",
+   "line": 15.86,
+   "low": 15.86,
+   "close": 16.3,
+   "days": 129
+  }
+ ],
+ "OGE": [
+  {
+   "group": "ascending",
+   "line": 49.62,
+   "low": 49.97,
+   "close": 50.45,
+   "days": 65
   },
   {
    "group": "channel_lower",
-   "line": 27.58,
-   "low": 27.76,
-   "close": 28.51,
-   "days": 110
+   "line": 49.62,
+   "low": 49.97,
+   "close": 50.45,
+   "days": 65
   },
   {
    "group": "channel_lower",
-   "line": 27.58,
-   "low": 27.76,
-   "close": 28.51,
-   "days": 110
+   "line": 49.62,
+   "low": 49.97,
+   "close": 50.45,
+   "days": 65
   }
  ],
  "PIPR": [
   {
    "group": "descending",
-   "line": 55.24,
-   "low": 54.38,
-   "close": 54.59,
-   "days": 163
+   "line": 55.09,
+   "low": 53.65,
+   "close": 54,
+   "days": 164
   },
   {
    "group": "channel_lower",
-   "line": 55.24,
-   "low": 54.38,
-   "close": 54.59,
-   "days": 163
-  }
- ],
- "PK": [
-  {
-   "group": "ascending",
-   "line": 16.01,
-   "low": 16,
-   "close": 16.36,
-   "days": 120
-  },
-  {
-   "group": "channel_lower",
-   "line": 16.01,
-   "low": 16,
-   "close": 16.36,
-   "days": 120
+   "line": 55.09,
+   "low": 53.65,
+   "close": 54,
+   "days": 164
   }
  ],
  "QGEN": [
   {
    "group": "ascending",
-   "line": 48.1,
-   "low": 48.491,
-   "close": 48.53,
-   "days": 159
+   "line": 48.17,
+   "low": 48.515,
+   "close": 48.56,
+   "days": 160
   },
   {
    "group": "channel_lower",
-   "line": 48.1,
-   "low": 48.491,
-   "close": 48.53,
-   "days": 159
+   "line": 48.17,
+   "low": 48.515,
+   "close": 48.56,
+   "days": 160
   }
  ],
- "RL": [
+ "RMD": [
   {
    "group": "ascending",
-   "line": 383.73,
-   "low": 380.41,
-   "close": 383.96,
-   "days": 69
+   "line": 236.43,
+   "low": 238.42,
+   "close": 239.62,
+   "days": 145
   },
   {
    "group": "channel_lower",
-   "line": 383.73,
-   "low": 380.41,
-   "close": 383.96,
-   "days": 69
+   "line": 236.43,
+   "low": 238.42,
+   "close": 239.62,
+   "days": 145
+  }
+ ],
+ "RNG": [
+  {
+   "group": "ascending",
+   "line": 69.51,
+   "low": 70.079,
+   "close": 72.03,
+   "days": 104
+  },
+  {
+   "group": "channel_lower",
+   "line": 69.51,
+   "low": 70.079,
+   "close": 72.03,
+   "days": 104
   }
  ],
  "ROAD": [
   {
    "group": "descending",
-   "line": 71.84,
-   "low": 72.53,
-   "close": 73.48,
-   "days": 194
+   "line": 71.51,
+   "low": 71.49,
+   "close": 72.33,
+   "days": 195
   },
   {
    "group": "channel_lower",
-   "line": 71.84,
-   "low": 72.53,
-   "close": 73.48,
-   "days": 194
-  }
- ],
- "SEZL": [
-  {
-   "group": "ascending",
-   "line": 143.41,
-   "low": 139.575,
-   "close": 140.77,
-   "days": 64
-  },
-  {
-   "group": "channel_lower",
-   "line": 143.41,
-   "low": 139.575,
-   "close": 140.77,
-   "days": 64
+   "line": 71.51,
+   "low": 71.49,
+   "close": 72.33,
+   "days": 195
   }
  ],
  "SF": [
   {
    "group": "descending",
    "line": 64.03,
-   "low": 64.62,
-   "close": 64.97,
-   "days": 143
+   "low": 63.915,
+   "close": 64.08,
+   "days": 144
   },
   {
    "group": "channel_lower",
    "line": 64.03,
-   "low": 64.62,
-   "close": 64.97,
-   "days": 143
+   "low": 63.915,
+   "close": 64.08,
+   "days": 144
   }
  ],
  "SGI": [
   {
    "group": "descending",
-   "line": 57.36,
-   "low": 57.92,
-   "close": 58.54,
-   "days": 153
+   "line": 57.24,
+   "low": 57.6,
+   "close": 58.01,
+   "days": 154
   },
   {
    "group": "channel_lower",
-   "line": 57.36,
-   "low": 57.92,
-   "close": 58.54,
-   "days": 153
+   "line": 57.24,
+   "low": 57.6,
+   "close": 58.01,
+   "days": 154
   }
  ],
  "SHO": [
   {
    "group": "ascending",
-   "line": 12.08,
-   "low": 12.024,
-   "close": 12.24,
-   "days": 185
+   "line": 12.09,
+   "low": 12.15,
+   "close": 12.45,
+   "days": 186
   },
   {
    "group": "channel_lower",
-   "line": 12.08,
-   "low": 12.024,
-   "close": 12.24,
-   "days": 185
+   "line": 12.09,
+   "low": 12.15,
+   "close": 12.45,
+   "days": 186
+  }
+ ],
+ "SMA": [
+  {
+   "group": "ascending",
+   "line": 38.89,
+   "low": 39.14,
+   "close": 39.6,
+   "days": 62
+  },
+  {
+   "group": "channel_lower",
+   "line": 38.89,
+   "low": 39.14,
+   "close": 39.6,
+   "days": 62
+  }
+ ],
+ "SNPS": [
+  {
+   "group": "ascending",
+   "line": 411.59,
+   "low": 415.355,
+   "close": 419.66,
+   "days": 72
+  }
+ ],
+ "SRE": [
+  {
+   "group": "horizontal",
+   "line": 77.5,
+   "low": 78.1,
+   "close": 78.87,
+   "days": 62
+  },
+  {
+   "group": "channel_lower",
+   "line": 77.5,
+   "low": 78.1,
+   "close": 78.87,
+   "days": 62
+  },
+  {
+   "group": "channel_lower",
+   "line": 77.5,
+   "low": 78.1,
+   "close": 78.87,
+   "days": 62
   }
  ],
  "SWK": [
   {
    "group": "ascending",
-   "line": 100.64,
-   "low": 101.289,
-   "close": 102.49,
-   "days": 188
+   "line": 100.87,
+   "low": 101.03,
+   "close": 101.56,
+   "days": 189
   },
   {
    "group": "channel_lower",
-   "line": 100.64,
-   "low": 101.289,
-   "close": 102.49,
-   "days": 188
+   "line": 100.87,
+   "low": 101.03,
+   "close": 101.56,
+   "days": 189
   }
  ],
  "TARS": [
   {
    "group": "ascending",
-   "line": 76.95,
-   "low": 75.67,
-   "close": 76.35,
-   "days": 111
+   "line": 77.1,
+   "low": 76.075,
+   "close": 76.37,
+   "days": 112
   },
   {
    "group": "channel_lower",
-   "line": 76.95,
-   "low": 75.67,
-   "close": 76.35,
-   "days": 111
+   "line": 77.1,
+   "low": 76.075,
+   "close": 76.37,
+   "days": 112
   }
  ],
- "TEAM": [
+ "TGTX": [
   {
    "group": "ascending",
-   "line": 125.62,
-   "low": 125.27,
-   "close": 127.47,
-   "days": 180
-  }
- ],
- "TECK": [
+   "line": 63.32,
+   "low": 63.75,
+   "close": 64.67,
+   "days": 167
+  },
   {
-   "group": "descending",
-   "line": 47.75,
-   "low": 48,
-   "close": 49.27,
+   "group": "channel_lower",
+   "line": 63.32,
+   "low": 63.75,
+   "close": 64.67,
    "days": 167
   }
  ],
  "TGT": [
   {
    "group": "ascending",
-   "line": 160.14,
-   "low": 159,
-   "close": 162.17,
-   "days": 159
+   "line": 160.4,
+   "low": 159.925,
+   "close": 161.96,
+   "days": 160
   },
   {
    "group": "channel_lower",
-   "line": 160.14,
-   "low": 159,
-   "close": 162.17,
-   "days": 159
+   "line": 160.4,
+   "low": 159.925,
+   "close": 161.96,
+   "days": 160
   }
  ],
  "TT": [
   {
    "group": "descending",
    "line": 390.34,
-   "low": 393.045,
-   "close": 393.79,
-   "days": 188
+   "low": 389.57,
+   "close": 392.43,
+   "days": 189
   }
  ],
  "TXNM": [
   {
    "group": "ascending",
-   "line": 58.69,
-   "low": 59.2,
-   "close": 59.23,
-   "days": 120
+   "line": 58.72,
+   "low": 59.09,
+   "close": 59.18,
+   "days": 121
   },
   {
    "group": "channel_lower",
-   "line": 58.69,
-   "low": 59.2,
-   "close": 59.23,
-   "days": 120
+   "line": 58.72,
+   "low": 59.09,
+   "close": 59.18,
+   "days": 121
+  }
+ ],
+ "UL": [
+  {
+   "group": "ascending",
+   "line": 64.34,
+   "low": 64.94,
+   "close": 65.21,
+   "days": 143
+  },
+  {
+   "group": "channel_lower",
+   "line": 64.34,
+   "low": 64.94,
+   "close": 65.21,
+   "days": 143
   }
  ],
  "ULTA": [
   {
    "group": "ascending",
-   "line": 603.76,
-   "low": 596.31,
-   "close": 604.03,
-   "days": 124
+   "line": 605.76,
+   "low": 599,
+   "close": 608.28,
+   "days": 125
   },
   {
    "group": "channel_lower",
-   "line": 603.76,
-   "low": 596.31,
-   "close": 604.03,
-   "days": 124
+   "line": 605.76,
+   "low": 599,
+   "close": 608.28,
+   "days": 125
+  }
+ ],
+ "UTHR": [
+  {
+   "group": "ascending",
+   "line": 553.16,
+   "low": 552.815,
+   "close": 555.01,
+   "days": 65
+  }
+ ],
+ "VIK": [
+  {
+   "group": "ascending",
+   "line": 94.39,
+   "low": 94.63,
+   "close": 95.34,
+   "days": 60
+  },
+  {
+   "group": "channel_lower",
+   "line": 94.39,
+   "low": 94.63,
+   "close": 95.34,
+   "days": 60
   }
  ],
  "VRTX": [
   {
    "group": "ascending",
-   "line": 528.25,
-   "low": 521.445,
-   "close": 522.51,
-   "days": 143
+   "line": 529.45,
+   "low": 519.69,
+   "close": 522.24,
+   "days": 144
   },
   {
    "group": "channel_lower",
-   "line": 528.25,
-   "low": 521.445,
-   "close": 522.51,
-   "days": 143
+   "line": 529.45,
+   "low": 519.69,
+   "close": 522.24,
+   "days": 144
+  }
+ ],
+ "VTRS": [
+  {
+   "group": "ascending",
+   "line": 18.94,
+   "low": 18.83,
+   "close": 19.29,
+   "days": 189
+  },
+  {
+   "group": "channel_lower",
+   "line": 18.94,
+   "low": 18.83,
+   "close": 19.29,
+   "days": 189
   }
  ],
  "VVV": [
   {
    "group": "ascending",
-   "line": 36.31,
-   "low": 36.61,
-   "close": 36.94,
-   "days": 68
+   "line": 36.52,
+   "low": 36.125,
+   "close": 36.4,
+   "days": 69
   }
  ],
  "W": [
   {
    "group": "horizontal",
    "line": 95.07,
-   "low": 95.04,
-   "close": 96.65,
-   "days": 81
+   "low": 93.7,
+   "close": 94.93,
+   "days": 82
+  },
+  {
+   "group": "channel_lower",
+   "line": 95.07,
+   "low": 93.7,
+   "close": 94.93,
+   "days": 82
   }
  ],
  "WAY": [
   {
    "group": "ascending",
-   "line": 27.77,
-   "low": 27.75,
-   "close": 27.85,
-   "days": 110
+   "line": 27.83,
+   "low": 27.76,
+   "close": 27.99,
+   "days": 111
   },
   {
    "group": "channel_lower",
-   "line": 27.77,
-   "low": 27.75,
-   "close": 27.85,
-   "days": 110
+   "line": 27.83,
+   "low": 27.76,
+   "close": 27.99,
+   "days": 111
   },
   {
    "group": "channel_lower",
-   "line": 27.77,
-   "low": 27.75,
-   "close": 27.85,
-   "days": 110
+   "line": 27.83,
+   "low": 27.76,
+   "close": 27.99,
+   "days": 111
   }
  ],
  "WHD": [
   {
    "group": "ascending",
-   "line": 57.43,
-   "low": 57.01,
-   "close": 57.42,
-   "days": 124
+   "line": 57.55,
+   "low": 56.87,
+   "close": 57.12,
+   "days": 125
   },
   {
    "group": "channel_lower",
-   "line": 57.43,
-   "low": 57.01,
-   "close": 57.42,
-   "days": 124
-  }
- ],
- "YOU": [
-  {
-   "group": "ascending",
-   "line": 55.4,
-   "low": 54.34,
-   "close": 58.12,
-   "days": 69
+   "line": 57.55,
+   "low": 56.87,
+   "close": 57.12,
+   "days": 125
   }
  ],
  "Z": [
   {
    "group": "descending",
    "line": 26.85,
-   "low": 26.96,
-   "close": 27.77,
-   "days": 128
+   "low": 26.705,
+   "close": 27.1,
+   "days": 129
   },
   {
    "group": "channel_lower",
    "line": 26.85,
-   "low": 26.96,
-   "close": 27.77,
-   "days": 128
+   "low": 26.705,
+   "close": 27.1,
+   "days": 129
+  }
+ ],
+ "ZBH": [
+  {
+   "group": "ascending",
+   "line": 104.2,
+   "low": 104.895,
+   "close": 105.34,
+   "days": 60
+  },
+  {
+   "group": "channel_lower",
+   "line": 104.2,
+   "low": 104.895,
+   "close": 105.34,
+   "days": 60
   }
  ],
  "ZG": [
   {
    "group": "descending",
    "line": 27.26,
-   "low": 27.11,
-   "close": 27.88,
-   "days": 128
+   "low": 26.82,
+   "close": 27.2,
+   "days": 129
   },
   {
    "group": "channel_lower",
    "line": 27.26,
-   "low": 27.11,
-   "close": 27.88,
-   "days": 128
+   "low": 26.82,
+   "close": 27.2,
+   "days": 129
   }
  ]
 }
