@@ -9,14 +9,14 @@ segment cap_mega,sh_avgvol_o1000,sh_price_o10,ind_stocksonly: total=71 got=71
 סריקת תמיכות (קו כחול של Finviz)
 נסרקו 1557 מתוך 1557
 
-בתעלה/קו עולה (148):
-A, ACHC, ADMA, ADSK, AEO, AJG, AMGN, AMPL, APLE, ARXS, ATO, AVA, AVY, BBY, BEKE, BF-B, BJ, BRO, BTI, BTSG, BXP, CBC, CHYM, CL, CMS, CNP, COLD, COLM, COMP, CTSH, CUZ, CWST, CXW, CZR, DD, DLO, DLTR, DOCU, DOV, DTE, ECL, ED, EFX, EGP, EHC, EL, ELS, ES, ESS, ESTC, EXC, EXR, FA, FDXF, FISV, FTS, FTV, GCT, GKOS, GPN, HGTY, HLT, HNI, HRB, HSIC, IEX, IMAX, INTA, IR, KO, KSS, LLY, LNT, LTH, MAC, MAR, MDLZ, MMSI, MRK, MRSH, NCLH, NGG, NI, NIQ, NJR, NOG, NTR, NVS, OGE, OGS, OLLI, OTIS, PAYC, PECO, PEGA, PHG, PK, PKG, PNW, PRM, PSA, PYPL, QGEN, RDN, RELX, RGEN, RHP, RMD, RNG, ROP, RPM, RTO, SHO, SIG, SKT, SLGN, SN, SNN, SNPS, SO, SW, SWK, TARS, TEAM, TGTX, TREX, TRU, TSN, TXNM, TXRH, UDR, UL, UTHR, V, VICI, VLTO, VMC, VMRK, VNT, VTRS, WAT, WEC, WH, WHD, WST, XYZ, YOU, ZBH
+בתעלה/קו עולה (147):
+A, ACHC, ADMA, ADSK, AEO, AJG, AMGN, AMPL, APLE, ARXS, ATO, AVA, AVY, BBY, BEKE, BF-B, BJ, BRO, BTI, BTSG, BXP, CBC, CHYM, CL, CMS, CNP, COLD, COLM, COMP, CTSH, CUZ, CWST, CXW, CZR, DD, DLO, DLTR, DOCU, DOV, DTE, ECL, ED, EFX, EGP, EHC, ELS, ES, ESS, ESTC, EXC, EXR, FA, FDXF, FISV, FTS, FTV, GCT, GKOS, GPN, HGTY, HLT, HNI, HRB, HSIC, IEX, IMAX, INTA, IR, KO, KSS, LLY, LNT, LTH, MAC, MAR, MDLZ, MMSI, MRK, MRSH, NCLH, NGG, NI, NIQ, NJR, NOG, NTR, NVS, OGE, OGS, OLLI, OTIS, PAYC, PECO, PEGA, PHG, PK, PKG, PNW, PRM, PSA, PYPL, QGEN, RDN, RELX, RGEN, RHP, RMD, RNG, ROP, RPM, RTO, SHO, SIG, SKT, SLGN, SN, SNN, SNPS, SO, SW, SWK, TARS, TEAM, TGTX, TREX, TRU, TSN, TXNM, TXRH, UDR, UL, UTHR, V, VICI, VLTO, VMC, VMRK, VNT, VTRS, WAT, WEC, WH, WHD, WST, XYZ, YOU, ZBH
 
 אופקית (17):
 ACMR, BGC, BLLN, CDP, EC, GAP, GS, HOMB, KRG, MWA, NKE, NVST, PHM, SRE, STAG, STEP, TRNO
 
-גבול תחתון של תעלה (1):
-FTDR
+גבול תחתון של תעלה (2):
+EL, FTDR
 
 קו יורד (לבדוק בעין) (41):
 ADM, AMCR, APAM, AXTI, BBT, BKNG, BXSL, CAKE, CAMT, CARR, CLDX, CVBF, EDU, EXPE, FBP, FFBC, FHB, FUL, GWRE, HIW, HRL, IDYA, KBH, LINE, NNN, PB, PENG, SBCF, SF, SFNC, SGI, SON, SSB, SWX, SYM, TOL, TRMK, UBSI, WMS, WSBC, WSM
@@ -718,6 +718,22 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "days": 78
   }
  ],
+ "CWST": [
+  {
+   "group": "ascending",
+   "line": 96.54,
+   "low": 95.29,
+   "close": 96.39,
+   "days": 62
+  },
+  {
+   "group": "channel_lower",
+   "line": 96.54,
+   "low": 95.29,
+   "close": 96.39,
+   "days": 62
+  }
+ ],
  "CXW": [
   {
    "group": "ascending",
@@ -741,22 +757,6 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "low": 29.67,
    "close": 29.76,
    "days": 161
-  }
- ],
- "CWST": [
-  {
-   "group": "ascending",
-   "line": 96.54,
-   "low": 95.29,
-   "close": 96.39,
-   "days": 62
-  },
-  {
-   "group": "channel_lower",
-   "line": 96.54,
-   "low": 95.29,
-   "close": 96.39,
-   "days": 62
   }
  ],
  "DD": [
@@ -941,14 +941,14 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
  ],
  "EL": [
   {
-   "group": "ascending",
+   "group": "channel_lower",
    "line": 101.61,
    "low": 99.76,
    "close": 100.79,
    "days": 192
   },
   {
-   "group": "channel_lower",
+   "group": "ascending",
    "line": 101.61,
    "low": 99.76,
    "close": 100.79,
@@ -1144,29 +1144,6 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "days": 191
   }
  ],
- "FTS": [
-  {
-   "group": "ascending",
-   "line": 58.6,
-   "low": 57.95,
-   "close": 58.01,
-   "days": 60
-  },
-  {
-   "group": "channel_lower",
-   "line": 58.6,
-   "low": 57.95,
-   "close": 58.01,
-   "days": 60
-  },
-  {
-   "group": "channel_lower",
-   "line": 58.6,
-   "low": 57.95,
-   "close": 58.01,
-   "days": 60
-  }
- ],
  "FTV": [
   {
    "group": "ascending",
@@ -1190,6 +1167,29 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "low": 44.51,
    "close": 45.08,
    "days": 167
+  }
+ ],
+ "FTS": [
+  {
+   "group": "ascending",
+   "line": 58.6,
+   "low": 57.95,
+   "close": 58.01,
+   "days": 60
+  },
+  {
+   "group": "channel_lower",
+   "line": 58.6,
+   "low": 57.95,
+   "close": 58.01,
+   "days": 60
+  },
+  {
+   "group": "channel_lower",
+   "line": 58.6,
+   "low": 57.95,
+   "close": 58.01,
+   "days": 60
   }
  ],
  "GAP": [
@@ -1856,22 +1856,6 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "days": 146
   }
  ],
- "OGE": [
-  {
-   "group": "ascending",
-   "line": 49.77,
-   "low": 49.12,
-   "close": 49.38,
-   "days": 68
-  },
-  {
-   "group": "channel_lower",
-   "line": 49.77,
-   "low": 49.12,
-   "close": 49.38,
-   "days": 68
-  }
- ],
  "OGS": [
   {
    "group": "ascending",
@@ -1893,6 +1877,22 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "low": 82.535,
    "close": 83.25,
    "days": 65
+  }
+ ],
+ "OGE": [
+  {
+   "group": "ascending",
+   "line": 49.77,
+   "low": 49.12,
+   "close": 49.38,
+   "days": 68
+  },
+  {
+   "group": "channel_lower",
+   "line": 49.77,
+   "low": 49.12,
+   "close": 49.38,
+   "days": 68
   }
  ],
  "OLLI": [
@@ -2479,22 +2479,6 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "days": 160
   }
  ],
- "STEP": [
-  {
-   "group": "horizontal",
-   "line": 39.0,
-   "low": 38.12,
-   "close": 38.65,
-   "days": 130
-  },
-  {
-   "group": "channel_lower",
-   "line": 39.0,
-   "low": 38.12,
-   "close": 38.65,
-   "days": 130
-  }
- ],
  "STAG": [
   {
    "group": "horizontal",
@@ -2509,6 +2493,22 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "low": 36.075,
    "close": 36.17,
    "days": 189
+  }
+ ],
+ "STEP": [
+  {
+   "group": "horizontal",
+   "line": 39.0,
+   "low": 38.12,
+   "close": 38.65,
+   "days": 130
+  },
+  {
+   "group": "channel_lower",
+   "line": 39.0,
+   "low": 38.12,
+   "close": 38.65,
+   "days": 130
   }
  ],
  "SW": [
@@ -2543,6 +2543,15 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "days": 191
   }
  ],
+ "SWX": [
+  {
+   "group": "descending",
+   "line": 79.97,
+   "low": 80.37,
+   "close": 80.89,
+   "days": 197
+  }
+ ],
  "SYM": [
   {
    "group": "descending",
@@ -2557,15 +2566,6 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "low": 30.375,
    "close": 30.72,
    "days": 111
-  }
- ],
- "SWX": [
-  {
-   "group": "descending",
-   "line": 79.97,
-   "low": 80.37,
-   "close": 80.89,
-   "days": 197
   }
  ],
  "TARS": [
@@ -2972,6 +2972,15 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "days": 156
   }
  ],
+ "WSBC": [
+  {
+   "group": "descending",
+   "line": 30.67,
+   "low": 30.04,
+   "close": 30.52,
+   "days": 175
+  }
+ ],
  "WSM": [
   {
    "group": "descending",
@@ -2986,15 +2995,6 @@ https://finviz.com/screener.ashx?v=210&t=WMS,WSBC,WSM,WST,XYZ,YOU,ZBH
    "low": 168.53,
    "close": 169.42,
    "days": 157
-  }
- ],
- "WSBC": [
-  {
-   "group": "descending",
-   "line": 30.67,
-   "low": 30.04,
-   "close": 30.52,
-   "days": 175
   }
  ],
  "WST": [
